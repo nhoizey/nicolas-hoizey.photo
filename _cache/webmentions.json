@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-28T06:15:07.011Z",
+  "lastFetched": "2026-11-29T06:16:03.895Z",
   "webmentions": [
     {
       "type": "entry",
@@ -327864,6 +327864,286 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/bali-mynah/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/bali-mynah/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117689356178431801#favorited-by-114379521139960377",
+      "published": "2026-11-28T06:42:42Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T06:42:42Z",
+      "wm-id": 2058007,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117689356178431801/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/costa-rican-chondrodesmus/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/costa-rican-chondrodesmus/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117688174008119848#favorited-by-114379521139960377",
+      "published": "2026-11-28T06:42:43Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T06:42:43Z",
+      "wm-id": 2058008,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117688174008119848/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/brahman-cows-in-costa-rica/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/brahman-cows-in-costa-rica/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "schneckenhaus",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/cd0ac6685a512bbf60bc7c9dfd92441a1416a325c3abe7d892506fe3729cd405.jpg",
+        "url": "https://pixelfed.de/zofe"
+      },
+      "url": "https://mamot.fr/@nhoizey/117682511515139752#favorited-by-114147200592145915",
+      "published": "2026-11-28T07:10:47Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T07:10:47Z",
+      "wm-id": 2058010,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117682511515139752/114147200592145915",
+      "wm-target": "https://nicolas-hoizey.photo/photos/the-castle-of-milazzo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/the-castle-of-milazzo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tony",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/8b28caef3c241c3970559f9ad516be91fe8ebc2577707d9d17d3bf299bff6c00.jpg",
+        "url": "https://pixelfed.au/kongasyd"
+      },
+      "url": "https://mamot.fr/@nhoizey/117693835854042359#favorited-by-114021062409988733",
+      "published": "2026-11-28T11:40:22Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T11:40:22Z",
+      "wm-id": 2058049,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117693835854042359/114021062409988733",
+      "wm-target": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "RM 🟡🟣🟡",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/e8904d0259df7c7721f1470a2dee5645f9b74be48c549e64d7478a408b2c589b.jpg",
+        "url": "https://pixelfed.social/TokyoCityUrbex"
+      },
+      "url": "https://mamot.fr/@nhoizey/117693835854042359#favorited-by-113831980240210389",
+      "published": "2026-11-28T11:40:22Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T11:40:22Z",
+      "wm-id": 2058048,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117693835854042359/113831980240210389",
+      "wm-target": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Bäume verschenken im Regenwald",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/d4b63e370e8950c9174efaebcae6c2b88452dc1c2f94cfb623b481dc084efa4a.jpg",
+        "url": "https://social.tchncs.de/@PlantacionesEdelman"
+      },
+      "url": "https://mamot.fr/@nhoizey/117693835854042359#favorited-by-359288",
+      "published": "2026-11-28T11:40:24Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T11:40:24Z",
+      "wm-id": 2058050,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117693835854042359/359288",
+      "wm-target": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Sol R. ⛅",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/198355571dd89d9ae69a3e197699591f3eb0a41a02dc76220c3e189a7c30fd3a.jpg",
+        "url": "https://mamot.fr/@MarSolRivas"
+      },
+      "url": "https://mamot.fr/@nhoizey/117693835854042359#favorited-by-329706",
+      "published": "2026-11-28T11:40:28Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T11:40:28Z",
+      "wm-id": 2058052,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117693835854042359/329706",
+      "wm-target": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Dave",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/ba1ebf541bd7ebb1c8047fa16a4ae7546a63644c329dd79281fcaef6fdb67495.jpg",
+        "url": "https://pixelfed.social/davewalker5"
+      },
+      "url": "https://mamot.fr/@nhoizey/117693835854042359#favorited-by-115057308109848244",
+      "published": "2026-11-28T11:40:28Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T11:40:28Z",
+      "wm-id": 2058051,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117693835854042359/115057308109848244",
+      "wm-target": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117693835854042359#favorited-by-113513794052763932",
+      "published": "2026-11-28T12:11:54Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T12:11:54Z",
+      "wm-id": 2058058,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117693835854042359/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "ICareAboutTheWorld",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/24670ee8cb8cb2178737d9186ff1e61b1da41a7b8fcc6c7e5bcd6b217e8a1453.png",
+        "url": "https://mas.to/@ICareAboutTheWorld"
+      },
+      "url": "https://mamot.fr/@nhoizey/117693835854042359#favorited-by-109322251141889536",
+      "published": "2026-11-28T14:09:40Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T14:09:40Z",
+      "wm-id": 2058077,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117693835854042359/109322251141889536",
+      "wm-target": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117693835854042359#favorited-by-110651355078160221",
+      "published": "2026-11-28T14:42:54Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T14:42:54Z",
+      "wm-id": 2058082,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117693835854042359/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "playdoh kitchen",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a22aaa1865c9520c6314ced058c7fa982a5eda567ef2b22b3bd3ce37cffc746c.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117693835854042359#favorited-by-114891269374305316",
+      "published": "2026-11-28T14:42:54Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T14:42:54Z",
+      "wm-id": 2058081,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117693835854042359/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "DeeTeaTee",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/ef528015cc66f55028be0c5cf6c56aac2d5790b2298a643a992f9f6c5cd24e56.png",
+        "url": "https://pixelfed.social/DeeTeaTee"
+      },
+      "url": "https://mamot.fr/@nhoizey/117693835854042359#favorited-by-117496695550768460",
+      "published": "2026-11-28T16:38:22Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T16:38:22Z",
+      "wm-id": 2058089,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117693835854042359/117496695550768460",
+      "wm-target": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/squirrel-cuckoo/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Myotis Myotis",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/708da73d081b6eaea3901803eddc3081d25a3eb4b86ddb8c9268bd17c18a2650.jpg",
+        "url": "https://pixelfed.social/Myotis"
+      },
+      "url": "https://mamot.fr/@nhoizey/117689356178431801#favorited-by-503687",
+      "published": "2026-11-28T18:52:30Z",
+      "published_ts": null,
+      "wm-received": "2026-11-28T18:52:30Z",
+      "wm-id": 2058101,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117689356178431801/503687",
+      "wm-target": "https://nicolas-hoizey.photo/photos/costa-rican-chondrodesmus/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/costa-rican-chondrodesmus/",
       "wm-property": "like-of",
       "wm-private": false
     }
