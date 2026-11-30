@@ -103,6 +103,7 @@ geo:
   longitude: -83.310645
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 118 122 49
   darkVibrant: 76 116 4
@@ -111,9 +112,6 @@ colors:
   darkMuted: 72 86 46
   lightMuted: 203 203 180
 lqip: data:image/webp;base64,UklGRrIBAABXRUJQVlA4IKYBAACQDACdASpkAEMAP02UvFi2Kyajt7p/GsApiWNsIVxcEXSmWnFHzi60L0Gn9zTvIm8sMlC2NcyQnxlXcDa/FjP1SGPae7+BXdWzJSU4Y9ys5wQZeAeV1EEvgpqXsr3wKw5clX0cl+Jekgx7NdhQAP7oYKkMyhiEp38K9uT8b6AKZp1stRCREM2+H55Osmw/jTd+21o46X1YYWL1XxMkCJt5mkPDlpzF3yVH8n+LaytrWxnWv3n+lhudXZefdrfNh0CV5oFJcVaIlWJx64QB989m/yde3VrK4ZPk9/r9pK3gsynRLnWwfz5vFhQE35jP2tubOAdDkX15hI8DahBtD2vIBFbDJD/FJ2YRuAwXyMePEoE1vm/lJglPPJDvBOcA8fyUYlI/dS9IRwlzQhARJSyiwbZ70FivZtOP26kV042FtR7B977hFVwgYtDOoLdIGtgo+GtUBRbiSQ9aIuDiUgvMg+K/FTzt4sR3yLo7IBSDg8b3KqUIjmoDcIbp/aOH0YnGvag4PsxuqcTSFmgnLY7OYHt67NbYo46x3V4MoJ4JzLurIsAAAA==
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 The golden-mantled howler (Alouatta palliata palliata) ranges throughout much of Central America, in Guatemala, Honduras, Nicaragua and Costa Rica, and possibly Panama.
