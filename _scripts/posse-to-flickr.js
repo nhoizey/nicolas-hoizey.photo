@@ -268,6 +268,18 @@ const posseToFlickr = async () => {
 		groups.add("76716807@N00").add("79884596@N00");
 	}
 
+	// Central America
+
+	if (tagsForGroups.has("central-america")) {
+		groups.add("850402@N23").add("99652266@N00");
+	}
+
+	// Costa Rica
+
+	if (tagsForGroups.has("costa-rica")) {
+		groups.add("981262@N24").add("307332@N25").add("81577596@N00").add("65365565@N00").add("68546743@N00");
+	}
+
 	/* **************************************************************
 	 * Activities groups
 	 * **************************************************************/
@@ -494,12 +506,17 @@ const posseToFlickr = async () => {
 		groups.add("842458@N22");
 	}
 
+	if (tagsForGroups.has("bird") && tagsForGroups.has("costa-rica")) {
+		groups.add("969763@N24");
+	}
+
 	if (tagsForGroups.has("bird") && tagsForGroups.has("wildlife")) {
 		groups
 			.add("709187@N23")
 			.add("1568944@N22")
 			.add("1408810@N24")
-			.add("14775412@N21");
+			.add("14775412@N21")
+			.add("1343140@N23");
 	}
 
 	if (tagsForGroups.has("bird")) {
@@ -549,6 +566,10 @@ const posseToFlickr = async () => {
 			.add("40029665@N00");
 	}
 
+	if (tagsForGroups.has("arthropods")) {
+		groups.add("338472@N21").add("1374239@N24");
+	}
+
 	if (tagsForGroups.has("marine-mammals")) {
 		groups.add("34724210@N00");
 	}
@@ -563,6 +584,10 @@ const posseToFlickr = async () => {
 
 	if (tagsForGroups.has("wildlife") && tagsForGroups.has("africa")) {
 		groups.add("99071611@N00").add("2473768@N21");
+	}
+
+	if (tagsForGroups.has("wildlife") && tagsForGroups.has("costa-rica")) {
+		groups.add("2674471@N22").add("1554075@N23").add("631760@N23").add("1578825@N24");
 	}
 
 	if (tagsForGroups.has("wildlife")) {
