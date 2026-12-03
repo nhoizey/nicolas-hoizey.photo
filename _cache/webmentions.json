@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-29T06:16:03.895Z",
+  "lastFetched": "2026-12-03T06:22:38.560Z",
   "webmentions": [
     {
       "type": "entry",
@@ -328144,6 +328144,206 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/costa-rican-chondrodesmus/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/costa-rican-chondrodesmus/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Bäume verschenken im Regenwald",
+        "photo": "https://static.mamot.fr/cache/accounts/avatars/000/359/288/original/c282c02889632b58.jpg",
+        "url": "https://social.tchncs.de/@PlantacionesEdelman"
+      },
+      "url": "https://mamot.fr/@nhoizey/117709997223129535#reblogged-by-359288",
+      "published": "2026-12-01T09:21:36Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T09:21:36Z",
+      "wm-id": 2059254,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117709997223129535/359288",
+      "wm-target": "https://nicolas-hoizey.photo/photos/golden-mantled-howler-monkey/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.photo/photos/golden-mantled-howler-monkey/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117709997223129535#favorited-by-114891269374305316",
+      "published": "2026-12-01T09:51:52Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T09:51:52Z",
+      "wm-id": 2059260,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117709997223129535/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/golden-mantled-howler-monkey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/golden-mantled-howler-monkey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Peter Kevin Contreras",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/58ba1064f9b8678e6e429c442979f8ea37fd829bdd23200e93adb3a4cc27f0ad.jpg",
+        "url": "https://pixelfed.social/decarbonization"
+      },
+      "url": "https://mamot.fr/@nhoizey/117709997223129535#favorited-by-114331409715632221",
+      "published": "2026-12-01T10:28:03Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T10:28:03Z",
+      "wm-id": 2059266,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117709997223129535/114331409715632221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/golden-mantled-howler-monkey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/golden-mantled-howler-monkey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117709997223129535#favorited-by-110651355078160221",
+      "published": "2026-12-01T15:01:09Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T15:01:09Z",
+      "wm-id": 2059318,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117709997223129535/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/golden-mantled-howler-monkey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/golden-mantled-howler-monkey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Mark Ohe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2754b0407e0e8679313830bd357e4bfa9f4bfdc6e7c7b07bd878c2d309e4397e.jpg",
+        "url": "https://mastodon.energy/@mark_ohe"
+      },
+      "url": "https://mamot.fr/@nhoizey/117712008132292153#favorited-by-109417568659618332",
+      "published": "2026-12-01T16:53:17Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T16:53:17Z",
+      "wm-id": 2059344,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117712008132292153/109417568659618332",
+      "wm-target": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Séleste 🚲 🏳️‍⚧️🔧",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/306353d2b6abfa977bc6e11d9b588679dbf6e51e845ffe39471489822d652de1.png",
+        "url": "https://masto.bike/@missbullitt"
+      },
+      "url": "https://mamot.fr/@nhoizey/117712008132292153#favorited-by-114211570101912188",
+      "published": "2026-12-01T16:53:17Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T16:53:17Z",
+      "wm-id": 2059343,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117712008132292153/114211570101912188",
+      "wm-target": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117712008132292153#favorited-by-114891269374305316",
+      "published": "2026-12-01T17:19:01Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T17:19:01Z",
+      "wm-id": 2059355,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117712008132292153/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117712008132292153#favorited-by-113513794052763932",
+      "published": "2026-12-01T17:19:01Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T17:19:01Z",
+      "wm-id": 2059354,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117712008132292153/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117709997223129535#favorited-by-113513794052763932",
+      "published": "2026-12-01T17:19:03Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T17:19:03Z",
+      "wm-id": 2059356,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117709997223129535/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/golden-mantled-howler-monkey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/golden-mantled-howler-monkey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Dr. Karine GADRE",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/02e4cea2f53861bfb555d0df24f4fba61069472ec00eb6d516cda58deb9fa3a3.jpg",
+        "url": "https://mastodon.art/@culturediff"
+      },
+      "url": "https://mamot.fr/@nhoizey/117712008132292153#favorited-by-114613956525089785",
+      "published": "2026-12-01T21:18:56Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T21:18:56Z",
+      "wm-id": 2059411,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117712008132292153/114613956525089785",
+      "wm-target": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
       "wm-property": "like-of",
       "wm-private": false
     }
