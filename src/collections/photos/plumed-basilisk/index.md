@@ -93,6 +93,7 @@ geo:
   longitude: -83.245471945
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 205 209 75
   darkVibrant: 60 84 4
@@ -101,9 +102,6 @@ colors:
   darkMuted: 96 80 42
   lightMuted: 164 160 132
 lqip: data:image/webp;base64,UklGRl4BAABXRUJQVlA4IFIBAACwCwCdASpkAEMAP3GkyVu0v7urrbVbm/AuCWMAzytQkeJDCiBwl1cVqCK4QIr5TAWnpjs4QPNHy1a6i4/6/eEGPntwliYZc7rLGgaNWmab49U+n6VfxTtjaB3ewD+n/JsOWZWtyQAA/s0LlKt4bMt2XtHiIYd3unKg7sBJlipe1Prvt4uTSga+I8D+lqLrIGGxrpo61bvW5hewcrMt2ePwb3uVkfHj+g7dkuadXzucUV0ZETU3lo6iLS6ZFGS9Rf8SKxLEWHXgtb3iot6l6a7pBibCUaOJdDbjUAZ6ws+x1H/r56ZV7uZqyMmSqAkp/2s4pq77LNhNlBu7YYW/Fn6eTi1LX0a1B37zDvn7AvuJUiP2BWEOLisGGXO24u0bbjXshsaWWfe6cx5fweacfE0/fGe4ztwRItWPnZAE5DEtU1KE0gW9LE1xJObqNA4BbwAAAA==
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 The plumed basilisk is a tree-dwelling lizard native to Central America that inhabits tropical rainforests, wooded riverbanks and marshy areas where the vegetation provides it with both perches and shelter.

@@ -78,6 +78,7 @@ geo:
   longitude: -83.2451825
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 188 181 51
   darkVibrant: 122 115 7
@@ -86,9 +87,6 @@ colors:
   darkMuted: 89 80 47
   lightMuted: 193 180 143
 lqip: data:image/webp;base64,UklGRvgBAABXRUJQVlA4IOwBAAAQEgCdASpkAEMAP2WawFizK6ajszbe2mAsiUAZQRIRyBhu72v/HawPK5kwhUCb48ZM7zP5PfZ4G2B8ZcXc1o+c5sa+h2HONvneRPyqsvejKc/UIDbZ1lzBhaFp+wczi9E2kKPxbSWgzB4xq/e5lzdGpu9DajQQrDH7pIcqd6Dn2AalJlhyxyZsq1gkB/66kZJ3TeNKySdB4AAA/UIqVAaga69ZzCfsFKC4tUYHpSndubz3vsLQ614vzSms67hAop6uyqtR75DY8BzLdwiucHIfjmQzr0lqiFE1QnjyiAI+ZMU/d/ja/srpwW9fU0HdTNc+WEt1PVovJXNlR6PHmcE8uxkK9Y+oONYLx00tPEwPOs/qW+DPCSxNSyD0llwJl5YckOxbixmoYhfdGEv6mQMPkJDjVrYfbBuSZ7+c3JS6sX7wx5zhMdGnIwrCQNAWkvG00U5tAu5jKRlmIiSfP5mmL5bq8QOrGzmEGq+7sI1tPNjgKKlZr4aUoxMu2wpbwoPTtl5J8lp4FSZvPz2WfjyJSDPWKJ2KeSDAZast/sCROSyy8enQy+4w6AHwQk1QRK8G/MQaW5HG+W0jQT7ZUEyjEgBMKx08xgGBU6+JoV4mLks5lBPptuI8KhCOz1vy9au1JL+8vyaX3MAAAAA=
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 The green heron is a small, dark heron, often crouched with its neck tucked into its shoulders and standing low on its legs. In flight, it has a distinctive silhouette and flight pattern.

@@ -100,6 +100,7 @@ geo:
   longitude: -83.25137083333334
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 127 160 34
   darkVibrant: 85 118 12
@@ -108,9 +109,6 @@ colors:
   darkMuted: 85 91 49
   lightMuted: 189 177 116
 lqip: data:image/webp;base64,UklGRooBAABXRUJQVlA4IH4BAACwDACdASpkAEMAP22ev1i0q6YjszVdspAtiWVqw1ziUIAHn+vZMoPokYmjOr9z/bbEjLNkBhW16lHBMHtGqhsVjaZ0dPVKCjY67kTVviO0i8WsqBp3skgmZ8cQyPLsxE0wOPQSC5QJZaFyfQG9mADcVvm6VVmwTuz2U4O7LH7nhDxBcbzaFl0V0WbGvrmwPdsXGT6RgN1iboG5gHvOedvC6s18cKpJ6by2SqGu8IQqffMHGf/ergJlf2VBXshKVGbtEZTDSkcjrxJy0jVT4h2neMwdyT1xZtPKmEwGVaGMXEP7H9cwfxnEL8SrXbD1+jB9zDI2w1l//3xibQs2aP0G5XCChU1rqo05S64YVClYGZOHBfJgKtzovGF8NpjnTrKncHRbHDd1GVEQ/kue3rO7FWVGqHUNrz+52x3Jmv8048D+Xvo+5QwxdNTGUVrQ8INXs0TNJRhRrlQcL7j6G4+mbZVOvSgn/2bxFdw/7WdSlbCSfWbCkmIy/9XrGAAA
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 Geoffroy's spider monkey is one of the largest New World monkeys, often weighing as much as 9 kg.

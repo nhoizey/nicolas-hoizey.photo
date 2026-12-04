@@ -79,6 +79,7 @@ geo:
   longitude: -83.2453225
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 135 129 64
   darkVibrant: 132 76 4
@@ -87,9 +88,6 @@ colors:
   darkMuted: 74 86 47
   lightMuted: 206 204 173
 lqip: data:image/webp;base64,UklGRjICAABXRUJQVlA4ICYCAADwFACdASpkAEMAP3Ggxlu0qqekMHR7wpAuCWMAzjgmcwvYuQwfUvFop/yKNjPpLK8bCXxfOlf/Ymt5MljvLwT5h9fNAUExWRxUKewwjne6++PTeRFyZ1mQwxzADLfG1HD48oZHVjJVDH1Eunl86dLvnVlTRDCPA9VxZ4N6x5y1c/KMCSgZ7JKTuwOvJuXxzVs40WK+no7nxwwM9+LNzCfaKbsYn8Dje/R8fGEqkAx2IAD+cayjDTXCtnSDRJ3CqnwHNHSQ1c8Ry1jEbEfVcF7uiZNnJGsSLpxsyAMeCFrCmTkVMKgtZngTNZh6obEsaHUjyPUCB2t7V4YdicCigfw5ajL4gJfWS2B+mE9pxzKIOJ4XCrHJLYoonJUs8VAqAt4ZJOfXdcFNX4/iYwDo9Kwr+wMQIdI6dEBK7d5lg06oXO3Sjj4MAhfOXhrbG/fO2GRuoWDtwF0koiCAnRWTarkfMQ3YUKKBOhgOyaiss1mjHDXq+FFDJ7VM09IWVzCfal04ZbKajkTFBgp9F6TR0t1FtQJKo0cBqlQlrxEKdOwj9RfcLnRThdDTSY3qpejpmut4iclLSdgh89BHLq0kVFL4HMimfuEk/U7V89FsSvg19v9qXaBRBrOgiY+55darQAWteipwMGxqMRjSILeT+R492hta2KKey1G90A+MC7mP2RrZv12VJScFudecgBeQUnBfLwZO8lys19fbhQ3qZpIY+jkJR4AA
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 The most striking feature of the keel-billed toucan is undoubtedly its long, banana-shaped beak. This appendage, which completely covers the front of the face, is green with a broad, bright orange patch on the side, a large red patch at the tip of the upper mandible and a more subtle blue mark along the edge of the lower mandible.
