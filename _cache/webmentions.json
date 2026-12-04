@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-03T06:22:38.560Z",
+  "lastFetched": "2026-12-04T06:16:22.691Z",
   "webmentions": [
     {
       "type": "entry",
@@ -328344,6 +328344,209 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/attempt-to-rescue-a-juvenile-hawksbill-turtle/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Wilfried Strang",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b617d95a03f2834bba04f2e32a35b335bfa40c77f8f1832659ebad11bf35090a.jpg",
+        "url": "https://mastodon.social/@Strangphotography"
+      },
+      "url": "https://mamot.fr/@nhoizey/117723591919856837#favorited-by-114398726695840867",
+      "published": "2026-12-03T18:06:15Z",
+      "published_ts": null,
+      "wm-received": "2026-12-03T18:06:15Z",
+      "wm-id": 2059873,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117723591919856837/114398726695840867",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "emmagene :heart_transgender:",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7bd82c34c40b9c8903f862650eba9b70f8ce0615990bdaaf6781a9249abef3e1.png",
+        "url": "https://social.lol/@emma"
+      },
+      "url": "https://mamot.fr/@nhoizey/117723591919856837#reblogged-by-117568558435272367",
+      "published": "2026-12-03T18:06:15Z",
+      "published_ts": null,
+      "wm-received": "2026-12-03T18:06:15Z",
+      "wm-id": 2059872,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117723591919856837/117568558435272367",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "emmagene :heart_transgender:",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7bd82c34c40b9c8903f862650eba9b70f8ce0615990bdaaf6781a9249abef3e1.png",
+        "url": "https://social.lol/@emma"
+      },
+      "url": "https://mamot.fr/@nhoizey/117723591919856837#favorited-by-117568558435272367",
+      "published": "2026-12-03T18:06:15Z",
+      "published_ts": null,
+      "wm-received": "2026-12-03T18:06:15Z",
+      "wm-id": 2059871,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117723591919856837/117568558435272367",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117723591919856837#favorited-by-114891269374305316",
+      "published": "2026-12-03T18:06:21Z",
+      "published_ts": null,
+      "wm-received": "2026-12-03T18:06:21Z",
+      "wm-id": 2059874,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117723591919856837/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://static.mamot.fr/cache/accounts/avatars/114/307/257/434/206/498/original/7d831216b22579f1.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117723591919856837#favorited-by-114307257434206498",
+      "published": "2026-12-03T19:10:31Z",
+      "published_ts": null,
+      "wm-received": "2026-12-03T19:10:31Z",
+      "wm-id": 2059881,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117723591919856837/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117723591919856837#favorited-by-113513794052763932",
+      "published": "2026-12-03T19:10:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-03T19:10:32Z",
+      "wm-id": 2059882,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117723591919856837/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Thijs Lucas",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b9b1d24bc58cfce5eed887a49fa3fbfa993addc425e53a4eac73ea17e626f974.jpg",
+        "url": "https://pixel.tchncs.de/Thijs_Lucas"
+      },
+      "url": "https://mamot.fr/@nhoizey/117723591919856837#favorited-by-113856560557033345",
+      "published": "2026-12-03T20:11:15Z",
+      "published_ts": null,
+      "wm-received": "2026-12-03T20:11:15Z",
+      "wm-id": 2059897,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117723591919856837/113856560557033345",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Myotis Myotis",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/708da73d081b6eaea3901803eddc3081d25a3eb4b86ddb8c9268bd17c18a2650.jpg",
+        "url": "https://pixelfed.social/Myotis"
+      },
+      "url": "https://pixelfed.social/p/Myotis/1034209531283861423",
+      "published": "2026-12-03T20:59:26+00:00",
+      "published_ts": 1796331566,
+      "wm-received": "2026-12-03T21:13:10Z",
+      "wm-id": 2059994,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117723591919856837/117724385780287962",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-protocol": "webmention",
+      "content": {
+        "text": "How cute! 😍 And good luck on your way!🐢"
+      },
+      "in-reply-to": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Myotis Myotis",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/708da73d081b6eaea3901803eddc3081d25a3eb4b86ddb8c9268bd17c18a2650.jpg",
+        "url": "https://pixelfed.social/Myotis"
+      },
+      "url": "https://mamot.fr/@nhoizey/117723591919856837#favorited-by-503687",
+      "published": "2026-12-03T21:13:10Z",
+      "published_ts": null,
+      "wm-received": "2026-12-03T21:13:10Z",
+      "wm-id": 2059995,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117723591919856837/503687",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "MigsGarden",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b2f2f851e0389fee326a2b99a2abc330864ad70a74d5886b9afd1a63214e7f00.jpg",
+        "url": "https://pixelfed.social/MigsGarden"
+      },
+      "url": "https://mamot.fr/@nhoizey/117723591919856837#favorited-by-112555206662590515",
+      "published": "2026-12-03T22:16:24Z",
+      "published_ts": null,
+      "wm-received": "2026-12-03T22:16:24Z",
+      "wm-id": 2060382,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117723591919856837/112555206662590515",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-hawksbill-sea-turtle-running-towards-the-sea/",
       "wm-property": "like-of",
       "wm-private": false
     }
