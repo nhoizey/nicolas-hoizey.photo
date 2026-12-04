@@ -77,8 +77,8 @@
     <div class="description e-content" data-pagefind-body>
       {{ content | markdownify | safe }}
     </div>
-
-    {% if platforms[page.fileSlug] | keys | length > 0 %}
+    
+    {% if platforms[page.fileSlug] | keys | length > 0 or inaturalist[page.fileSlug] %}
       {% set photoLinks = platforms[page.fileSlug] %}
       <div class="platforms">
         <p>{% inline_icon 'share' %} You can also find this photo on other platforms:</p>
@@ -95,6 +95,9 @@
           {% endif %}
           {% if photoLinks.locationscout %}
             <li>{% external_icon 'locationscout' %} Find where and how to shoot the same <a href="https://www.locationscout.net/{{ photoLinks.locationscout }}">on Locationscout</a></li>
+          {% endif %}
+          {% if inaturalist[page.fileSlug] %}
+            <li>{% external_icon 'inaturalist' %} Find this observation <a href="https://www.inaturalist.org/observations/{{ inaturalist[page.fileSlug] }}">on iNaturalist</a></li>
           {% endif %}
         </ul>
       </div>

@@ -37,6 +37,7 @@ const ICONS = {
 	feeds: { name: "rss", source: "feather" },
 	mastodon: { name: "mastodon", source: "simple" },
 	alwaysdata: { name: "alwaysdata", source: "simple" },
+	inaturalist: { name: "inaturalist", source: "local" },
 };
 
 const inline_iconMemoize = {};
