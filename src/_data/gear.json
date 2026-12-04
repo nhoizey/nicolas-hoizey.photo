@@ -51,6 +51,11 @@
 			"model": "iPhone 6s",
 			"hashtags": "#iPhone"
 		},
+		"Apple iPhone 17 Pro": {
+			"brand": "Apple",
+			"model": "iPhone 17 Pro",
+			"hashtags": "#iPhone"
+		},
 		"Konica Corporation Konica Digital Camera KD-400Z": {
 			"brand": "Konica",
 			"model": "KD-400Z",
@@ -148,6 +153,7 @@
 			"short": "135mm"
 		},
 		"iPhone 6s back camera 4.15mm f/2.2": false,
+		"iPhone 17 Pro back triple camera 16.891mm f/2.8": false,
 		"LUMIX G VARIO 12-32/F3.5-5.6": {
 			"brand": "Panasonic",
 			"model": "Lumix G Vario 12-32mm f/3.5-5.6 MEGA OIS",

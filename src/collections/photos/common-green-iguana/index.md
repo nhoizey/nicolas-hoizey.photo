@@ -84,6 +84,7 @@ geo:
   longitude: -83.23781527833333
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 130 165 8
   darkVibrant: 67 99 5
@@ -92,9 +93,6 @@ colors:
   darkMuted: 90 93 58
   lightMuted: 177 170 125
 lqip: data:image/webp;base64,UklGRkICAABXRUJQVlA4IDYCAACwFACdASpkAEMAP2WawVizKycjtfStymAsiWQAzBRbvtB4XLrKiw9q2USJmZzo89aVe8HKS3vZBU3a5pckrolSQzom+l8o2556cnjfLDGImnrQ+JDGGn8O3QZEwYIRu2IE+Eh4LOMoV99nv4dIjdrVzbet0DBkkqoSu7l6im10AINmGXy2rtMI24dcI9zcUgVrr+DAsNY/a6TtTvL3O74ibXkdyJzNE6uBJTkwYgAA+i59jh78OEhpqr4NyfMJKJzoQPbxATBzAX7Buf2wGo1lbFJjD5AbGN8tjzbxs162+rI8JgsJQv73nwpqHQKjkT41C/KWzhZzjBiqBb5ZujZDfXnT3WQwh0c9C+EXAgfVyJNuvxhwTMpy8SSLuZmMwwBltdLmrVX4ymigog/AnPQaxzMLET8HhaNEqOsJIb+Rj1HxTB/kz35k8n3AVKiOgE2LTiKOP34UslArpqxxo09jnqcPtQhLxnU5wFjsNvlQHuP4laUBY0Vyho2kVJkSDVZ9ADzLWmMPLeEUUtXUpWNhd0FqdcC0ZddeGKbKj+de+6FlTVAztrKu8SlctK4refth+Oy3P8X6jOhrWgZYErcU8BPn+wM0GHOmYh3bqK0OYsFvHcpJj5hOBo3htMAWMosueJvRf04ITqatQi0DDembD5bSa2vMyKYVMFb6rtq1WESpurdcQqXdA4PaXezGG3dK5+tb47dVHFCj91hF2tCmjvPYzHp65Eh6PvOl/T8e1vhTXIAAAA==
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 This large green iguana, one of Costa Rica’s iconic animals, is basking in the sun on a branch by the water’s edge, and isn’t shy at all.
