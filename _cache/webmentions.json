@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-05T06:15:25.911Z",
+  "lastFetched": "2026-12-06T06:15:53.458Z",
   "webmentions": [
     {
       "type": "entry",
@@ -329048,6 +329048,293 @@
       "wm-protocol": "webmention",
       "repost-of": "https://nicolas-hoizey.photo/photos/common-green-iguana/",
       "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Mark",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/572d2c9de65e36b99923bc6a3716e3cef703ca2a605c2c08b4a3cb4ad1615d64.png",
+        "url": "https://pixelfed.social/madnessbrains"
+      },
+      "url": "https://pixelfed.social/p/madnessbrains/1034821889951736186",
+      "published": "2026-12-05T13:32:44+00:00",
+      "published_ts": 1796477564,
+      "wm-received": "2026-12-05T13:49:39Z",
+      "wm-id": 2060894,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117733933779038642/117733953938130622",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "content": {
+        "text": "The way the heron is tucked into itself makes the shot feel intimate."
+      },
+      "in-reply-to": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Nicolas Hoizey",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/68e6f1617572bd4c2158727e6c1693ec1d0ab76e3f29f51d93c5895ee2c8e6b0.jpg",
+        "url": "https://mamot.fr/@nhoizey"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733988996492744",
+      "published": "2026-12-05T13:41:43+00:00",
+      "published_ts": 1796478103,
+      "wm-received": "2026-12-05T13:49:39Z",
+      "wm-id": 2060893,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117733933779038642/117733988996492744",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "content": {
+        "html": "<p><span class=\"h-card\"><a href=\"https://pixelfed.social/madnessbrains\" class=\"u-url\">@<span>madnessbrains</span></a></span> indeed. Green herons are often like that.</p>",
+        "text": "@madnessbrains indeed. Green herons are often like that."
+      },
+      "in-reply-to": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "GuettisKnippse",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/29d8bec261fbd6cf10cbf4c1e4b1930709d5f5a848228c4b809831fce57c8021.png",
+        "url": "https://federation.network/@GuettisKnippse"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-111626648801109062",
+      "published": "2026-12-05T13:49:39Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T13:49:39Z",
+      "wm-id": 2060892,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/111626648801109062",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-114891269374305316",
+      "published": "2026-12-05T13:49:41Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T13:49:41Z",
+      "wm-id": 2060897,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "PixlLotta",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/47557b040340de9ac98c10b6c4f0950b85b92a597d8855e9148fcc53457dd254.jpg",
+        "url": "https://troet.cafe/@ShutterRatata"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-110858420973948775",
+      "published": "2026-12-05T13:49:41Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T13:49:41Z",
+      "wm-id": 2060896,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/110858420973948775",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "ICareAboutTheWorld",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/24670ee8cb8cb2178737d9186ff1e61b1da41a7b8fcc6c7e5bcd6b217e8a1453.png",
+        "url": "https://mas.to/@ICareAboutTheWorld"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-109322251141889536",
+      "published": "2026-12-05T13:49:41Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T13:49:41Z",
+      "wm-id": 2060895,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/109322251141889536",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Glorya_Johanne",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/430acd3c1ec5508d9dcc5ae6e20ee6eff0ef7c20983410ddc9c4cd0079bfc1c7.jpg",
+        "url": "https://pixelfed.social/Glorya.Johanne"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-116568504112454513",
+      "published": "2026-12-05T13:49:42Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T13:49:42Z",
+      "wm-id": 2060900,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/116568504112454513",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Sol R. ⛅",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/198355571dd89d9ae69a3e197699591f3eb0a41a02dc76220c3e189a7c30fd3a.jpg",
+        "url": "https://mamot.fr/@MarSolRivas"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-329706",
+      "published": "2026-12-05T13:49:42Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T13:49:42Z",
+      "wm-id": 2060899,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/329706",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Mark",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/572d2c9de65e36b99923bc6a3716e3cef703ca2a605c2c08b4a3cb4ad1615d64.png",
+        "url": "https://pixelfed.social/madnessbrains"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-117615924871857053",
+      "published": "2026-12-05T13:49:42Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T13:49:42Z",
+      "wm-id": 2060898,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/117615924871857053",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-113513794052763932",
+      "published": "2026-12-05T14:42:39Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T14:42:39Z",
+      "wm-id": 2060912,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Bäume verschenken im Regenwald",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/d4b63e370e8950c9174efaebcae6c2b88452dc1c2f94cfb623b481dc084efa4a.jpg",
+        "url": "https://social.tchncs.de/@PlantacionesEdelman"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-359288",
+      "published": "2026-12-05T14:42:39Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T14:42:39Z",
+      "wm-id": 2060911,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/359288",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Wilfried Strang",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b617d95a03f2834bba04f2e32a35b335bfa40c77f8f1832659ebad11bf35090a.jpg",
+        "url": "https://mastodon.social/@Strangphotography"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-114398726695840867",
+      "published": "2026-12-05T15:45:41Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T15:45:41Z",
+      "wm-id": 2060924,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/114398726695840867",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-110651355078160221",
+      "published": "2026-12-05T16:13:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T16:13:32Z",
+      "wm-id": 2060930,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117733933779038642#favorited-by-114379521139960377",
+      "published": "2026-12-05T23:50:58Z",
+      "published_ts": null,
+      "wm-received": "2026-12-05T23:50:58Z",
+      "wm-id": 2061018,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117733933779038642/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
       "wm-private": false
     }
   ]
