@@ -87,6 +87,7 @@ geo:
   direction: 259.8631284916201
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 123 137 56
   darkVibrant: 118 136 10
@@ -95,9 +96,6 @@ colors:
   darkMuted: 67 67 48
   lightMuted: 177 184 201
 lqip: data:image/webp;base64,UklGRuACAABXRUJQVlA4INQCAAAwFQCdASpkAEsAP22gxVi0q6gjrrcOSpAtiWoAzXzNATGySN46492MQxymoKhP3u/n90O1c8WvyQykdU7+1G5y1PN5m2fD5sNTvU3JW1yQur8qMXvBdlp6Jbjs+ecZ3ajKoiPWU0HIwuO35h/0eeCospy7FPQNV19wFCUmlt34sGdZ2dsHBly2ZDDVJIrYGsFdNCLjXMU9Fsj07w2lKlb459fGQeNxA+EButbkdadCq0iwAP07Soq08by4hvNxI619of8QwwPqTXSu57l9yIzJYrfVw9e+I6uHNByGuSKncLs3LkCm9rX9Z4CyxXyu6404mceqzptvhhEK4yj7zCxhg+TEemyeVovaX1072AHodLkSP/OcU81EVelNIH/zzxdT0Zy1fiOe/QNN8cfMKY1GCSUy2wc/BWqtZJE7H6AlZ1veR7Or/ijpe1stCcXQ7tKq5beqatL/4ylwkmKH3KWUcJVY9yRJbTgEW0ICBgxPpceM6wD2wI68m186N3q8FIX84jajMFqQHtKcxpaOQ/5DfzdP6MqSiuQ86kV+pDxSsc94ZqGi2oEsdhwug7PYElwFAYbtrzl68+6HMwthB+hgsNgPGHqY6x3jaaidJnaGvlnV5MaarIxvxJ3RXvkAqAlqTVc2Zf/NDnBkF5F527E6wo8W1SKpDIu4ncUhP4OiBxZXzKMoKohFHpPcVL0U4tfiqgf48nXoP4XEWTmwI+jsy7GCGUwxJwA0BndeBYoVMN8YI17ex17xvsWmZV/M22uit/LF69WGeOUOB6OJ8vzFfh/n9FBCSEuqdcSge1ro7I1IIJO2aRNH+Xeu32pE8m7jfrW3qKUUANC3AJt1IuTpFQyyo5Onwc+0md4U+yjBIr2LATDdJJilSomCVLNNaQNcBrMZ7tF/GrCKrfyICdAQAEaPN50mRQ6aed6Sqpu1sRvIyFpe5oB6QcqSMXv+Fa954AAA
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 Central American Two-toed Sloth is the subspecies of Hoffmann's two-toed sloth found mainly in Costa Rica and Panama.
