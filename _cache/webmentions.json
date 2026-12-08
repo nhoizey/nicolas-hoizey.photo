@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-06T06:15:53.458Z",
+  "lastFetched": "2026-12-08T06:16:15.367Z",
   "webmentions": [
     {
       "type": "entry",
@@ -329334,6 +329334,366 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/a-green-heron-in-its-nest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Wilfried Strang",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b617d95a03f2834bba04f2e32a35b335bfa40c77f8f1832659ebad11bf35090a.jpg",
+        "url": "https://mastodon.social/@Strangphotography"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745129727775807#favorited-by-114398726695840867",
+      "published": "2026-12-07T13:42:26Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T13:42:26Z",
+      "wm-id": 2061697,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117745129727775807/114398726695840867",
+      "wm-target": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745129727775807#favorited-by-110651355078160221",
+      "published": "2026-12-07T14:39:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T14:39:32Z",
+      "wm-id": 2061736,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117745129727775807/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745129727775807#favorited-by-114891269374305316",
+      "published": "2026-12-07T14:39:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T14:39:32Z",
+      "wm-id": 2061735,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117745129727775807/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Oliver Švob",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/bbf2c20a6ab6b7c81d0f5071eef36a05d7a06aca612130e11a0831a432fa9a46.jpg",
+        "url": "https://pixelfed.social/malioli"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745129727775807#favorited-by-117516461113454605",
+      "published": "2026-12-07T15:02:37Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T15:02:37Z",
+      "wm-id": 2061747,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117745129727775807/117516461113454605",
+      "wm-target": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Bäume verschenken im Regenwald",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/d4b63e370e8950c9174efaebcae6c2b88452dc1c2f94cfb623b481dc084efa4a.jpg",
+        "url": "https://social.tchncs.de/@PlantacionesEdelman"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745129727775807#reblogged-by-359288",
+      "published": "2026-12-07T16:02:38Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T16:02:38Z",
+      "wm-id": 2061814,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117745129727775807/359288",
+      "wm-target": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745129727775807#favorited-by-113513794052763932",
+      "published": "2026-12-07T17:34:31Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T17:34:31Z",
+      "wm-id": 2061856,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117745129727775807/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745129727775807#favorited-by-114379521139960377",
+      "published": "2026-12-07T17:56:50Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T17:56:50Z",
+      "wm-id": 2061881,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117745129727775807/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/keel-billed-toucans/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Sol R. ⛅",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/198355571dd89d9ae69a3e197699591f3eb0a41a02dc76220c3e189a7c30fd3a.jpg",
+        "url": "https://mamot.fr/@MarSolRivas"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-329706",
+      "published": "2026-12-07T20:43:01Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T20:43:01Z",
+      "wm-id": 2061927,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/329706",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Oliver Švob",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/bbf2c20a6ab6b7c81d0f5071eef36a05d7a06aca612130e11a0831a432fa9a46.jpg",
+        "url": "https://pixelfed.social/malioli"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-117516461113454605",
+      "published": "2026-12-07T20:43:01Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T20:43:01Z",
+      "wm-id": 2061926,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/117516461113454605",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-114891269374305316",
+      "published": "2026-12-07T20:43:01Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T20:43:01Z",
+      "wm-id": 2061925,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "PJS-Leathercraft",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/cb28c83011ef0b542f76a80ab0a5ed032a9bd05e24350dcfb8581077d77ae38b.png",
+        "url": "https://pixelfed.social/PJS-Leathercraft"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-117252627317581905",
+      "published": "2026-12-07T20:43:02Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T20:43:02Z",
+      "wm-id": 2061929,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/117252627317581905",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tranquillou",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/f66bf211f324a0b46aa2143b11e26d76b0ae16447fc4be3bf4993bc123d142b2.png",
+        "url": "https://mamot.fr/@Tranquillou"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-300089",
+      "published": "2026-12-07T20:43:02Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T20:43:02Z",
+      "wm-id": 2061928,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/300089",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "StephaneHuart",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/456476f58c12b164fad72ce09c42ac7c5dea60a79402257c475743bedce485b3.png",
+        "url": "https://pixelfed.social/StephaneHuart"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-113483787598374474",
+      "published": "2026-12-07T21:14:24Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T21:14:24Z",
+      "wm-id": 2061932,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/113483787598374474",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Mauro",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/5f0776a5813b707bcb5a8543c57a52e75f76799a22600d26431a15c7d086ac67.png",
+        "url": "https://gram.social/maducan"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-114711207672926841",
+      "published": "2026-12-07T21:49:43Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T21:49:43Z",
+      "wm-id": 2061965,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/114711207672926841",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-113513794052763932",
+      "published": "2026-12-07T21:49:43Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T21:49:43Z",
+      "wm-id": 2061964,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-114379521139960377",
+      "published": "2026-12-07T23:20:19Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T23:20:19Z",
+      "wm-id": 2061980,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Wesley Soares",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/762afaeb91b690c585326db70736f777d7b2adfdb9aea4fdfd732aea7b500716.jpg",
+        "url": "https://metapixl.com/wesleysoares"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-111307429073340471",
+      "published": "2026-12-08T04:53:58Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T04:53:58Z",
+      "wm-id": 2062019,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/111307429073340471",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Ollie Boermans",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/5d35ee73c0d3f5114ab5319d45c37cb979c9ab5f4e5fb98f918a40b0a09d6745.png",
+        "url": "https://mastodon.social/@ollicle"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-106543",
+      "published": "2026-12-08T05:52:30Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T05:52:30Z",
+      "wm-id": 2062032,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/106543",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
       "wm-property": "like-of",
       "wm-private": false
     }
