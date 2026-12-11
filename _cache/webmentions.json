@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-08T06:16:15.367Z",
+  "lastFetched": "2026-12-11T06:19:35.642Z",
   "webmentions": [
     {
       "type": "entry",
@@ -329694,6 +329694,337 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-114307257434206498",
+      "published": "2026-12-08T12:20:58Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T12:20:58Z",
+      "wm-id": 2062123,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746904372781828#favorited-by-110651355078160221",
+      "published": "2026-12-08T14:54:53Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T14:54:53Z",
+      "wm-id": 2062146,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746904372781828/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/plumed-basilisk/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117752366311847882#favorited-by-114891269374305316",
+      "published": "2026-12-08T19:41:24Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T19:41:24Z",
+      "wm-id": 2062254,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117752366311847882/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Antonio Andrade",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/cf38cb256363d02c6b4737aa8cc5b739e68ffcc364866e29ca40dc567c094595.jpg",
+        "url": "https://pixelfed.social/antoniojtandrade"
+      },
+      "url": "https://mamot.fr/@nhoizey/117752366311847882#favorited-by-117128702032856216",
+      "published": "2026-12-08T19:41:24Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T19:41:24Z",
+      "wm-id": 2062253,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117752366311847882/117128702032856216",
+      "wm-target": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117752366311847882#favorited-by-113513794052763932",
+      "published": "2026-12-08T21:12:49Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T21:12:49Z",
+      "wm-id": 2062291,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117752366311847882/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Peter Kevin Contreras",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/58ba1064f9b8678e6e429c442979f8ea37fd829bdd23200e93adb3a4cc27f0ad.jpg",
+        "url": "https://pixelfed.social/decarbonization"
+      },
+      "url": "https://mamot.fr/@nhoizey/117752366311847882#favorited-by-114331409715632221",
+      "published": "2026-12-08T22:41:27Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T22:41:27Z",
+      "wm-id": 2062307,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117752366311847882/114331409715632221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "MigsGarden",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b2f2f851e0389fee326a2b99a2abc330864ad70a74d5886b9afd1a63214e7f00.jpg",
+        "url": "https://pixelfed.social/MigsGarden"
+      },
+      "url": "https://mamot.fr/@nhoizey/117752366311847882#favorited-by-112555206662590515",
+      "published": "2026-12-09T01:42:20Z",
+      "published_ts": null,
+      "wm-received": "2026-12-09T01:42:20Z",
+      "wm-id": 2062361,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117752366311847882/112555206662590515",
+      "wm-target": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Ojārs Kapteinis",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6d136ab2c4739961da939b2d17bc47b066b12272913884104cf73f5e0674747d.jpg",
+        "url": "https://pixel.kapteinis.lv/ojars"
+      },
+      "url": "https://mamot.fr/@nhoizey/117752366311847882#favorited-by-110795643064737098",
+      "published": "2026-12-09T15:55:38Z",
+      "published_ts": null,
+      "wm-received": "2026-12-09T15:55:38Z",
+      "wm-id": 2062697,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117752366311847882/110795643064737098",
+      "wm-target": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/geoffroy-s-spider-monkeys/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Mark",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/572d2c9de65e36b99923bc6a3716e3cef703ca2a605c2c08b4a3cb4ad1615d64.png",
+        "url": "https://pixelfed.social/madnessbrains"
+      },
+      "url": "https://pixelfed.social/p/madnessbrains/1036313598679481668",
+      "published": "2026-12-09T16:20:15+00:00",
+      "published_ts": 1796833215,
+      "wm-received": "2026-12-09T16:25:47Z",
+      "wm-id": 2062721,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117757165110374050/117757261929311188",
+      "wm-target": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-protocol": "webmention",
+      "content": {
+        "text": "Capturing the blue egret mid-flight shows great timing."
+      },
+      "in-reply-to": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Nicolas Hoizey",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/68e6f1617572bd4c2158727e6c1693ec1d0ab76e3f29f51d93c5895ee2c8e6b0.jpg",
+        "url": "https://mamot.fr/@nhoizey"
+      },
+      "url": "https://mamot.fr/@nhoizey/117757274583999756",
+      "published": "2026-12-09T16:23:33+00:00",
+      "published_ts": 1796833413,
+      "wm-received": "2026-12-09T16:25:47Z",
+      "wm-id": 2062722,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117757165110374050/117757274583999756",
+      "wm-target": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-protocol": "webmention",
+      "content": {
+        "html": "<p><span class=\"h-card\"><a href=\"https://pixelfed.social/madnessbrains\" class=\"u-url\">@<span>madnessbrains</span></a></span> Thanks 🙏 </p><p>I can thank the fast and accurate burst mode of my camera… 😄</p>",
+        "text": "@madnessbrains Thanks 🙏 \n\nI can thank the fast and accurate burst mode of my camera… 😄"
+      },
+      "in-reply-to": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Mike Lawton",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/103235237d4232a1b925a2797dfc00b58353d4c8c3055bb7ce5f7ea0f1f23da2.png",
+        "url": "https://mstdn.social/@mlawton"
+      },
+      "url": "https://mamot.fr/@nhoizey/117757165110374050#favorited-by-109305107386395706",
+      "published": "2026-12-09T16:25:56Z",
+      "published_ts": null,
+      "wm-received": "2026-12-09T16:25:56Z",
+      "wm-id": 2062724,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117757165110374050/109305107386395706",
+      "wm-target": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Mark",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/572d2c9de65e36b99923bc6a3716e3cef703ca2a605c2c08b4a3cb4ad1615d64.png",
+        "url": "https://pixelfed.social/madnessbrains"
+      },
+      "url": "https://mamot.fr/@nhoizey/117757165110374050#favorited-by-117615924871857053",
+      "published": "2026-12-09T16:25:56Z",
+      "published_ts": null,
+      "wm-received": "2026-12-09T16:25:56Z",
+      "wm-id": 2062723,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117757165110374050/117615924871857053",
+      "wm-target": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117757165110374050#favorited-by-114307257434206498",
+      "published": "2026-12-09T20:10:39Z",
+      "published_ts": null,
+      "wm-received": "2026-12-09T20:10:39Z",
+      "wm-id": 2062838,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117757165110374050/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "MigsGarden",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b2f2f851e0389fee326a2b99a2abc330864ad70a74d5886b9afd1a63214e7f00.jpg",
+        "url": "https://pixelfed.social/MigsGarden"
+      },
+      "url": "https://mamot.fr/@nhoizey/117757165110374050#favorited-by-112555206662590515",
+      "published": "2026-12-09T21:04:19Z",
+      "published_ts": null,
+      "wm-received": "2026-12-09T21:04:19Z",
+      "wm-id": 2062879,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117757165110374050/112555206662590515",
+      "wm-target": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Christian Alder",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/cc0b5bddf97c95ca608e83145a7ddb13bbb1d1238b5d1e9c90b50c71b235916e.jpg",
+        "url": "https://front-end.social/@hejchristian"
+      },
+      "url": "https://front-end.social/@hejchristian/117763834835821733",
+      "published": "2026-12-10T20:11:54+00:00",
+      "published_ts": 1796933514,
+      "wm-received": "2026-12-10T20:16:42Z",
+      "wm-id": 2063320,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117761787973568619/117763834868691498",
+      "wm-target": "https://nicolas-hoizey.photo/galleries/travels/europe/the-netherlands/schiermonnikoog/northern-lapwing-in-schiermonnikoog-s-westerplas/",
+      "wm-protocol": "webmention",
+      "content": {
+        "html": "<p><span class=\"h-card\"><a href=\"https://mamot.fr/@nhoizey\" class=\"u-url\">@<span>nhoizey</span></a></span> Stunning photo Nicolas! 🤩 Really captured the interesting wing colours :)</p>",
+        "text": "@nhoizey Stunning photo Nicolas! 🤩 Really captured the interesting wing colours :)"
+      },
+      "in-reply-to": "https://nicolas-hoizey.photo/galleries/travels/europe/the-netherlands/schiermonnikoog/northern-lapwing-in-schiermonnikoog-s-westerplas/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Christian Alder",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/cc0b5bddf97c95ca608e83145a7ddb13bbb1d1238b5d1e9c90b50c71b235916e.jpg",
+        "url": "https://front-end.social/@hejchristian"
+      },
+      "url": "https://mamot.fr/@nhoizey/117761787973568619#favorited-by-116449664195531844",
+      "published": "2026-12-10T20:16:50Z",
+      "published_ts": null,
+      "wm-received": "2026-12-10T20:16:50Z",
+      "wm-id": 2063321,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117761787973568619/116449664195531844",
+      "wm-target": "https://nicolas-hoizey.photo/galleries/travels/europe/the-netherlands/schiermonnikoog/northern-lapwing-in-schiermonnikoog-s-westerplas/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/galleries/travels/europe/the-netherlands/schiermonnikoog/northern-lapwing-in-schiermonnikoog-s-westerplas/",
       "wm-property": "like-of",
       "wm-private": false
     }
