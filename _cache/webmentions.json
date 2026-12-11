@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-10T06:19:54.430Z",
+  "lastFetched": "2026-12-11T06:19:35.642Z",
   "webmentions": [
     {
       "type": "entry",
@@ -329981,6 +329981,50 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Christian Alder",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/cc0b5bddf97c95ca608e83145a7ddb13bbb1d1238b5d1e9c90b50c71b235916e.jpg",
+        "url": "https://front-end.social/@hejchristian"
+      },
+      "url": "https://front-end.social/@hejchristian/117763834835821733",
+      "published": "2026-12-10T20:11:54+00:00",
+      "published_ts": 1796933514,
+      "wm-received": "2026-12-10T20:16:42Z",
+      "wm-id": 2063320,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117761787973568619/117763834868691498",
+      "wm-target": "https://nicolas-hoizey.photo/galleries/travels/europe/the-netherlands/schiermonnikoog/northern-lapwing-in-schiermonnikoog-s-westerplas/",
+      "wm-protocol": "webmention",
+      "content": {
+        "html": "<p><span class=\"h-card\"><a href=\"https://mamot.fr/@nhoizey\" class=\"u-url\">@<span>nhoizey</span></a></span> Stunning photo Nicolas! 🤩 Really captured the interesting wing colours :)</p>",
+        "text": "@nhoizey Stunning photo Nicolas! 🤩 Really captured the interesting wing colours :)"
+      },
+      "in-reply-to": "https://nicolas-hoizey.photo/galleries/travels/europe/the-netherlands/schiermonnikoog/northern-lapwing-in-schiermonnikoog-s-westerplas/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Christian Alder",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/cc0b5bddf97c95ca608e83145a7ddb13bbb1d1238b5d1e9c90b50c71b235916e.jpg",
+        "url": "https://front-end.social/@hejchristian"
+      },
+      "url": "https://mamot.fr/@nhoizey/117761787973568619#favorited-by-116449664195531844",
+      "published": "2026-12-10T20:16:50Z",
+      "published_ts": null,
+      "wm-received": "2026-12-10T20:16:50Z",
+      "wm-id": 2063321,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117761787973568619/116449664195531844",
+      "wm-target": "https://nicolas-hoizey.photo/galleries/travels/europe/the-netherlands/schiermonnikoog/northern-lapwing-in-schiermonnikoog-s-westerplas/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/galleries/travels/europe/the-netherlands/schiermonnikoog/northern-lapwing-in-schiermonnikoog-s-westerplas/",
       "wm-property": "like-of",
       "wm-private": false
     }
