@@ -78,6 +78,7 @@ geo:
   longitude: -83.263380555
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 123 164 68
   darkVibrant: 50 95 11
@@ -86,9 +87,6 @@ colors:
   darkMuted: 78 100 43
   lightMuted: 189 208 171
 lqip: data:image/webp;base64,UklGRiYBAABXRUJQVlA4IBoBAAAwCwCdASpkAEMAP3GgwVi0v7cvMlZsQ/AuCWNtXFrpBqT8vqOQ08ipBaBhn45K8ObYDpq1ELo1623P9fRQQZYqE/9rKt2IkDMU6hHhSghWtue8afWqtncLdkAtgvLBtt8YwAD+pBu1EsUw6szh6zQhvaWtTUc6N+L+Un4Sk6u3eca5DkqdxwoYjWgSQqGnGiY3/Pbr/wL/0DqWthCNt6iUyXy2BpBA5IjVfsxGdTjcLVSSAJmxIxPhbqHc1FtZJzwPtGjD41edVK5vMqTbbzx7WxjwiWc4F9AmQIsR7WERc6XgqV6VbyZeAsuDozy5F3VLaMvZdRt8Sn0zPT9JVjtz3Rl0AkiCyaRg6spUl8KMRCiVOv4ag34GRgA=
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 The Blue Egret is a New World species. It is found along the Pacific coast of the United States, as far south as Peru, and along the Atlantic coast of the United States, as far south as Brazil. It can also be seen in the West Indies.
