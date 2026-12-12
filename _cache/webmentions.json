@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-11T06:19:35.642Z",
+  "lastFetched": "2026-12-12T06:17:29.675Z",
   "webmentions": [
     {
       "type": "entry",
@@ -330025,6 +330025,66 @@
       "wm-target": "https://nicolas-hoizey.photo/galleries/travels/europe/the-netherlands/schiermonnikoog/northern-lapwing-in-schiermonnikoog-s-westerplas/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/galleries/travels/europe/the-netherlands/schiermonnikoog/northern-lapwing-in-schiermonnikoog-s-westerplas/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Sensual Art Real",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/1d1c5d4c47671797aaa20e8b1aa0dd055ac4e567d3577bc5d83a2d5d13f274b8.png",
+        "url": "https://mastodon.art/@sensualartreal"
+      },
+      "url": "https://mamot.fr/@nhoizey/117770155488655514#favorited-by-117516351926728261",
+      "published": "2026-12-11T23:38:13Z",
+      "published_ts": null,
+      "wm-received": "2026-12-11T23:38:13Z",
+      "wm-id": 2064009,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117770155488655514/117516351926728261",
+      "wm-target": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117770155488655514#favorited-by-113513794052763932",
+      "published": "2026-12-11T23:38:14Z",
+      "published_ts": null,
+      "wm-received": "2026-12-11T23:38:14Z",
+      "wm-id": 2064010,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117770155488655514/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117770155488655514#favorited-by-114891269374305316",
+      "published": "2026-12-12T01:41:36Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T01:41:36Z",
+      "wm-id": 2064035,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117770155488655514/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
       "wm-property": "like-of",
       "wm-private": false
     }
