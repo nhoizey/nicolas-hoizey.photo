@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-12T06:17:29.675Z",
+  "lastFetched": "2026-12-13T06:17:32.419Z",
   "webmentions": [
     {
       "type": "entry",
@@ -330085,6 +330085,206 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Handlung(s)Reisender 🍏",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/37ed0f35caee12346439b7aba147ddaf82895042ae1aa56599104566e449ba08.jpg",
+        "url": "https://mastodon.social/@Gerwin_"
+      },
+      "url": "https://mamot.fr/@nhoizey/117770155488655514#favorited-by-116415769514877815",
+      "published": "2026-12-12T07:47:18Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T07:47:18Z",
+      "wm-id": 2064068,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117770155488655514/116415769514877815",
+      "wm-target": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117770155488655514#favorited-by-110651355078160221",
+      "published": "2026-12-12T15:22:19Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T15:22:19Z",
+      "wm-id": 2064142,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117770155488655514/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117774120434764747#favorited-by-114891269374305316",
+      "published": "2026-12-12T16:12:13Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T16:12:13Z",
+      "wm-id": 2064151,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117774120434764747/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117774120434764747#favorited-by-110651355078160221",
+      "published": "2026-12-12T16:12:13Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T16:12:13Z",
+      "wm-id": 2064150,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117774120434764747/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117774120434764747#favorited-by-113513794052763932",
+      "published": "2026-12-12T16:12:13Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T16:12:13Z",
+      "wm-id": 2064149,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117774120434764747/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Natascha Wildlife & Nature",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7def4c4c7b596eb807dac2aa6d9257fed8ec68b747cddf8c03848291df5b3a38.png",
+        "url": "https://pixelfed.social/Natti23"
+      },
+      "url": "https://mamot.fr/@nhoizey/117757165110374050#favorited-by-117580313245586738",
+      "published": "2026-12-12T16:12:16Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T16:12:16Z",
+      "wm-id": 2064153,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117757165110374050/117580313245586738",
+      "wm-target": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/blue-egret-in-flight/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Natascha Wildlife & Nature",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7def4c4c7b596eb807dac2aa6d9257fed8ec68b747cddf8c03848291df5b3a38.png",
+        "url": "https://pixelfed.social/Natti23"
+      },
+      "url": "https://mamot.fr/@nhoizey/117770155488655514#favorited-by-117580313245586738",
+      "published": "2026-12-12T16:12:16Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T16:12:16Z",
+      "wm-id": 2064152,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117770155488655514/117580313245586738",
+      "wm-target": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Natascha Wildlife & Nature",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7def4c4c7b596eb807dac2aa6d9257fed8ec68b747cddf8c03848291df5b3a38.png",
+        "url": "https://pixelfed.social/Natti23"
+      },
+      "url": "https://mamot.fr/@nhoizey/117774120434764747#favorited-by-117580313245586738",
+      "published": "2026-12-12T16:12:38Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T16:12:38Z",
+      "wm-id": 2064154,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117774120434764747/117580313245586738",
+      "wm-target": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Glorya_Johanne",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/430acd3c1ec5508d9dcc5ae6e20ee6eff0ef7c20983410ddc9c4cd0079bfc1c7.jpg",
+        "url": "https://pixelfed.social/Glorya.Johanne"
+      },
+      "url": "https://mamot.fr/@nhoizey/117774120434764747#favorited-by-116568504112454513",
+      "published": "2026-12-12T16:46:13Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T16:46:13Z",
+      "wm-id": 2064156,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117774120434764747/116568504112454513",
+      "wm-target": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "MigsGarden",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b2f2f851e0389fee326a2b99a2abc330864ad70a74d5886b9afd1a63214e7f00.jpg",
+        "url": "https://pixelfed.social/MigsGarden"
+      },
+      "url": "https://mamot.fr/@nhoizey/117774120434764747#favorited-by-112555206662590515",
+      "published": "2026-12-12T17:47:17Z",
+      "published_ts": null,
+      "wm-received": "2026-12-12T17:47:17Z",
+      "wm-id": 2064164,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117774120434764747/112555206662590515",
+      "wm-target": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
       "wm-property": "like-of",
       "wm-private": false
     }
