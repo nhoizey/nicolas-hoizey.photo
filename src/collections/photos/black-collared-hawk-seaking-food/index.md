@@ -76,6 +76,7 @@ geo:
   longitude: -83.28042527833334
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 193 126 54
   darkVibrant: 84 132 4
@@ -84,9 +85,6 @@ colors:
   darkMuted: 107 113 59
   lightMuted: 166 183 103
 lqip: data:image/webp;base64,UklGRoICAABXRUJQVlA4IHYCAABQFQCdASpkAEMAP3GmxVm0rKejr5WsApAuCWIAyn+4gDv2lzRT8U7IMjhl36s/hFXW0YpP627wPT9OUuTTRccjg1t0BUw/m/2R43ahVtfyTStcAavU8aLf9ehHZoWvT0fMC4fULwrZI7zinb99wW5wV6jKpd0VK1684+OcAdyj0UoxpLFrOIYW0+cT8ZCv5XlPssHPci9MF2ALp6jN2kTykpGL2FzBc4YhSf3vGw6csc0FOAD+P0pj3N/jdCHpxqyrPFwnHIAIxiHmjSSNI0PPctECnPagbhSRsof2msZpKYbswgptsuZVvn5PPoRBQMdiZFqYqQs5zl3VRWxWuBeJApFGPby2+aPnEgwjM/FtEmqrASf2YqyduwlOuCDSPFwDN9rib4Bp/6pEInIChb7t202k5Zui5rO19hxTG6U7+H6bVO7pdkSgKNpUCcDsw7KztS+Hn5/VRst+KHRAKsu7evQSO8Ib2Gj75xO9AacI7/hSeoVA58CYrwg2C5HWwJb4yNKAdwZWIFeJX5dTiYuFKDdU82lyiALhXnjoSUdntXV0Po6WeJlciP1+MooXOgqjIBJytZb1DuAwSeUkCKkRliNB+yDlJRETEEHkbr6naqwitDRJvkXhpksL/2flHKl8zsHUcbJ6jsAGPP/F0J6Tn2uppbRFyz5HcK9HSJ9Nl0tS2H9KSm5hy/XO/I7r73RExFBLMlZ7E8ywPe1ITiCQk5Jlkvzsggdy9KYUbb6vIq6OOEXPgJZZM/QBR06XpKMJUbfkgZl29q9SP1N16uYwKDcHBv9UyVlGu3VmRFGeySfCI/tkDSnDMfsLd0sFg/b4u3EAAAA=
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 The Black-collared hawk is native to Central and South America.
