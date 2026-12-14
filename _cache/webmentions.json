@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-13T06:17:32.419Z",
+  "lastFetched": "2026-12-14T06:27:09.582Z",
   "webmentions": [
     {
       "type": "entry",
@@ -330285,6 +330285,166 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "exploratem",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/57d1e67cf43e176a55b887928de7cf415328a05f8b659ab1291a5550b24d20ad.png",
+        "url": "https://mastodon.social/@exploratem"
+      },
+      "url": "https://mamot.fr/@nhoizey/117779468524971480#favorited-by-117779470141538398",
+      "published": "2026-12-13T14:28:50Z",
+      "published_ts": null,
+      "wm-received": "2026-12-13T14:28:50Z",
+      "wm-id": 2064392,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117779468524971480/117779470141538398",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Gabriel A.",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/e6ea7afea0be70ffb9d4c3788e4519ed327e78daa6fe5672050e60459e0c84b0.png",
+        "url": "https://pixelfed.social/gabisim"
+      },
+      "url": "https://mamot.fr/@nhoizey/117779468524971480#favorited-by-116013168770614572",
+      "published": "2026-12-13T14:58:58Z",
+      "published_ts": null,
+      "wm-received": "2026-12-13T14:58:58Z",
+      "wm-id": 2064406,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117779468524971480/116013168770614572",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117779468524971480#favorited-by-114891269374305316",
+      "published": "2026-12-13T14:58:58Z",
+      "published_ts": null,
+      "wm-received": "2026-12-13T14:58:58Z",
+      "wm-id": 2064405,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117779468524971480/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Wilfried Strang",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b617d95a03f2834bba04f2e32a35b335bfa40c77f8f1832659ebad11bf35090a.jpg",
+        "url": "https://mastodon.social/@Strangphotography"
+      },
+      "url": "https://mamot.fr/@nhoizey/117779468524971480#favorited-by-114398726695840867",
+      "published": "2026-12-13T14:58:58Z",
+      "published_ts": null,
+      "wm-received": "2026-12-13T14:58:58Z",
+      "wm-id": 2064404,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117779468524971480/114398726695840867",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117779468524971480#favorited-by-113513794052763932",
+      "published": "2026-12-13T15:56:46Z",
+      "published_ts": null,
+      "wm-received": "2026-12-13T15:56:46Z",
+      "wm-id": 2064429,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117779468524971480/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117779468524971480#favorited-by-114307257434206498",
+      "published": "2026-12-13T15:56:46Z",
+      "published_ts": null,
+      "wm-received": "2026-12-13T15:56:46Z",
+      "wm-id": 2064428,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117779468524971480/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117779468524971480#favorited-by-114379521139960377",
+      "published": "2026-12-13T16:56:36Z",
+      "published_ts": null,
+      "wm-received": "2026-12-13T16:56:36Z",
+      "wm-id": 2064458,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117779468524971480/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Bäume verschenken im Regenwald",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/d4b63e370e8950c9174efaebcae6c2b88452dc1c2f94cfb623b481dc084efa4a.jpg",
+        "url": "https://social.tchncs.de/@PlantacionesEdelman"
+      },
+      "url": "https://mamot.fr/@nhoizey/117779468524971480#favorited-by-359288",
+      "published": "2026-12-13T16:56:40Z",
+      "published_ts": null,
+      "wm-received": "2026-12-13T16:56:40Z",
+      "wm-id": 2064459,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117779468524971480/359288",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
       "wm-property": "like-of",
       "wm-private": false
     }
