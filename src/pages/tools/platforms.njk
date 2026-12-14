@@ -48,7 +48,7 @@ table img {
     </tr>
   </thead>
   <tbody>
-    {% for item in collections.unique_photos %}
+    {% for item in collections.unique_photos | by_popularity %}
       <tr{% if platforms[item.fileSlug].flickr and platforms[item.fileSlug].mastodon and platforms[item.fileSlug].unsplash and platforms[item.fileSlug].locationscout %} class="all"{% endif %}>
         <td>
           <img
