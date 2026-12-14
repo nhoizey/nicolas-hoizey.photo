@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-14T06:27:09.582Z",
+  "lastFetched": "2026-12-14T21:16:15.926Z",
   "webmentions": [
     {
       "type": "entry",
@@ -330445,6 +330445,306 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-114891269374305316",
+      "published": "2026-12-14T08:35:10Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T08:35:10Z",
+      "wm-id": 2064837,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Fronk",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/0a634068d772da82ae75e2794ed221d7e8352f005cac0a500e4cea6a0c1afe40.jpg",
+        "url": "https://pixelfed.social/Mesto"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-113804794011138350",
+      "published": "2026-12-14T09:06:22Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T09:06:22Z",
+      "wm-id": 2064848,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/113804794011138350",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "noco｜Flower Photographer",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7b0d9e7ef84b070a97a8710e1287a363d2e78373ed176954f952686fe4508d1c.png",
+        "url": "https://mstdn.jp/@noco3n_com"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-109935480627128768",
+      "published": "2026-12-14T09:06:22Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T09:06:22Z",
+      "wm-id": 2064847,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/109935480627128768",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "GuettisKnippse",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/29d8bec261fbd6cf10cbf4c1e4b1930709d5f5a848228c4b809831fce57c8021.png",
+        "url": "https://federation.network/@GuettisKnippse"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-111626648801109062",
+      "published": "2026-12-14T09:06:23Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T09:06:23Z",
+      "wm-id": 2064849,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/111626648801109062",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-114307257434206498",
+      "published": "2026-12-14T10:27:18Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T10:27:18Z",
+      "wm-id": 2064862,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Ojārs Kapteinis",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6d136ab2c4739961da939b2d17bc47b066b12272913884104cf73f5e0674747d.jpg",
+        "url": "https://pixel.kapteinis.lv/ojars"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-110795643064737098",
+      "published": "2026-12-14T11:00:39Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T11:00:39Z",
+      "wm-id": 2064920,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/110795643064737098",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Wilfried Strang",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b617d95a03f2834bba04f2e32a35b335bfa40c77f8f1832659ebad11bf35090a.jpg",
+        "url": "https://mastodon.social/@Strangphotography"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-114398726695840867",
+      "published": "2026-12-14T12:09:29Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T12:09:29Z",
+      "wm-id": 2064926,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/114398726695840867",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "amberdusk",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/df3a9cb6e6261ccb40984b0a0b1ed811ec69e3a3a428dd17b333c251a55cad33.jpg",
+        "url": "https://pixelfed.dk/amberdusk"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-117689797745378184",
+      "published": "2026-12-14T12:34:09Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T12:34:09Z",
+      "wm-id": 2064936,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/117689797745378184",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-113513794052763932",
+      "published": "2026-12-14T13:30:16Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T13:30:16Z",
+      "wm-id": 2064951,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "MigsGarden",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b2f2f851e0389fee326a2b99a2abc330864ad70a74d5886b9afd1a63214e7f00.jpg",
+        "url": "https://pixelfed.social/MigsGarden"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-112555206662590515",
+      "published": "2026-12-14T16:17:28Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T16:17:28Z",
+      "wm-id": 2064997,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/112555206662590515",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-114379521139960377",
+      "published": "2026-12-14T16:46:33Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T16:46:33Z",
+      "wm-id": 2065001,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Myotis Myotis 🎄",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/708da73d081b6eaea3901803eddc3081d25a3eb4b86ddb8c9268bd17c18a2650.jpg",
+        "url": "https://pixelfed.social/Myotis"
+      },
+      "url": "https://mamot.fr/@nhoizey/117783621340933786#favorited-by-503687",
+      "published": "2026-12-14T20:22:06Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T20:22:06Z",
+      "wm-id": 2065033,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117783621340933786/503687",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-seaking-food/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Myotis Myotis 🎄",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/708da73d081b6eaea3901803eddc3081d25a3eb4b86ddb8c9268bd17c18a2650.jpg",
+        "url": "https://pixelfed.social/Myotis"
+      },
+      "url": "https://mamot.fr/@nhoizey/117779468524971480#favorited-by-503687",
+      "published": "2026-12-14T20:22:13Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T20:22:13Z",
+      "wm-id": 2065034,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117779468524971480/503687",
+      "wm-target": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/black-collared-hawk-eating-fish/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Myotis Myotis 🎄",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/708da73d081b6eaea3901803eddc3081d25a3eb4b86ddb8c9268bd17c18a2650.jpg",
+        "url": "https://pixelfed.social/Myotis"
+      },
+      "url": "https://mamot.fr/@nhoizey/117774120434764747#favorited-by-503687",
+      "published": "2026-12-14T20:22:14Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T20:22:14Z",
+      "wm-id": 2065035,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117774120434764747/503687",
+      "wm-target": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/great-curassow-in-rio-madre-de-dios/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Myotis Myotis 🎄",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/708da73d081b6eaea3901803eddc3081d25a3eb4b86ddb8c9268bd17c18a2650.jpg",
+        "url": "https://pixelfed.social/Myotis"
+      },
+      "url": "https://mamot.fr/@nhoizey/117770155488655514#favorited-by-503687",
+      "published": "2026-12-14T20:22:15Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T20:22:15Z",
+      "wm-id": 2065036,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117770155488655514/503687",
+      "wm-target": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
       "wm-property": "like-of",
       "wm-private": false
     }
