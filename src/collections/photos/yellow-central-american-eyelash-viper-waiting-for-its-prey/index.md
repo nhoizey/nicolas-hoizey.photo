@@ -73,6 +73,7 @@ geo:
   longitude: -82.83514861166667
   country: Costa Rica
   city: Talamanca
+  map: true
 colors:
   vibrant: 216 146 10
   darkVibrant: 127 124 4
@@ -81,9 +82,6 @@ colors:
   darkMuted: 148.32824427480918 144.82442748091603 4.671755725190825
   lightMuted: 129.53374233128832 122.0245398773006 23.466257668711663
 lqip: data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAAAwCACdASpkAEMAP3GyzF60ub2tp1n687AuCUAZKYcRZkx9PZcmQ7Mtvvemp6DpBJ2sOwlADn1bsOv3cztKUZosEcJAdEJvoPr3WAD+7oMFei/VeFp7OYrAGYPxuBuNX+C0yQIapEQjHTl5swIYKzRMJYJs9AV8qBk5DFpYWWf9sK0Gg9OrAvFT5FaEw/YPlBd/DGx96x2WRsALPGwQemoiMrggphp2cExqlz+NoES+0cXA/a8msdUPXzS/lBTBKnZtPD+K4kFeqrtotegOHq7QsfkOiAVesk3ATPRu06u4HEac2z5OVd+6ZZu2KNlhJ39KwKphifSOVO2hebledMPnocfB4JCr6xr1XJtkgAA=
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 There was unfortunately a lot of steam on my camera lens when we saw this small yet impressive animal.

@@ -79,6 +79,7 @@ geo:
   direction: 296.8500003814843
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 103.88888888888886 217.22222222222223 37.77777777777778
   darkVibrant: 44 92 16
@@ -87,9 +88,6 @@ colors:
   darkMuted: 65 85 43
   lightMuted: 154 204 158
 lqip: data:image/webp;base64,UklGRn4BAABXRUJQVlA4IHIBAACQCgCdASpkAEsAP3Giw1i0rDglMVXsAwAuCWUA1FiK7l8EkKBpZPu3L2IRr5PL9pyGD3f2J5ZdnqdcGfI6BZZJ8+uZJLNnO+YD6a/Ju/dqOqGmfr0CXgk9aIJ1zOAA+r23pv0N/SnmZUlfm9L3ICLZPBR6EzokPspQdZujZU0ggIgVPslThCmw3SIq1RVootVqtf8g/CHuc5gawngKtfvg58Yo+mg/+aCl2I0AfEoRWA0Qcym/0BDplrm0iDFArL7mIAHIW/O7iQyT6WiNOFLvyzz00cZBF9xAl+oYT7n2JQKw1JWxp+TmblPB9FBy0vLj4xN/FV7RRtwwBztA/WpI/mFvuaFi59Bi+1o8xThixTV5mf2fh3Pbcnz3EWq31fQvgTXOSKgLEllYTQ9mmoswW27yqafHSqQ9k+i4DrQKjoPEzdD4YIyuVG6BLGSOuGi5dIDOQ+SIOvteFcABbGU3cRR62t3xG7SwEUCBXaEiAAAA
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 Drymobius margaritiferus, commonly known as the speckled racer, is a species of nonvenomous colubrid snake native to the Americas.

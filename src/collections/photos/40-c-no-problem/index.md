@@ -55,10 +55,10 @@ dimensions:
   width: 3500
   height: 2333
 geo:
-  latitude: -2.6660933333333334
-  longitude: 37.28133166666667
+  latitude: -2.666093
+  longitude: 37.281332
   country: Kenya
-  city: Amboseli National Park
+  city: Entonet
   map: true
 colors:
   vibrant: 72 108 192

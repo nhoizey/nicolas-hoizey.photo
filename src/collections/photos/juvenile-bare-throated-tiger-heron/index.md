@@ -78,6 +78,7 @@ geo:
   longitude: -83.23612666666666
   country: Costa Rica
   city: Matina
+  map: true
 colors:
   vibrant: 175 171 60
   darkVibrant: 118 111 22
@@ -86,9 +87,6 @@ colors:
   darkMuted: 82 91 42
   lightMuted: 199 181 142
 lqip: data:image/webp;base64,UklGRuwBAABXRUJQVlA4IOABAACwEACdASpkAEMAP12auFiyq6UlN7bNUlAriWMAzvO4SjvgCyW5LSrbFf8NIs9E2oxf1KmF5f9NXok1Y4vsFbfbOz4fImDrgCGcwhu8wiveyB6V8tbkNXCvGKWGT1qm4Uk/aJFZIrFtN9mv0qO+UgA24jzl7Sj8rNrhQuVmIg2oMAr9Ev3bRc0bpS0gV7cAAP6es69YWhIbSe8weM97RB9WA6WRre1BBPI7CnUGKqvUeyDZNR4AFeTO+UAAqjuvlJzvxHJLMxpqs1adswUj3xoEXJEp5hyJELzPYmcOp17E2XNZGVBR7PDMrAu1fzJL08lZI2DrOEbSpy3+1yIhI9Gu08Sr519KzmDdUHxm72r/4jM+fs3w/C1P47m4YDfcAKQ8jy/9ApkPxr7oR/XB547KejVfQgvGgIsLuOnPkmjRBqriMZVf70sxLqRkxC/fPNQH+AJpKunAK2Y44tbqN0tfZeoNVFlWCXhpdqSDH6gTnqnpEksa62lh1Djix3sLlstCq5kWBGkNQJ8ocki2SjbhE6x4YY4kXKAkVQQcSqYdbiZ+yxofx24IQLdYKp396RMI+x9AHG2jFKeWvfB9MZaLqU/xoAYcjBwcNicVW+GDqgWL2PKzRJb6EIjwxAcAAAA=
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 Bare-throated Tiger Heron juveniles are heavily streaked or mottled with cinnamon-brown and brown. The tail and wings are blackish with 4 or 5 narrow white bars.
