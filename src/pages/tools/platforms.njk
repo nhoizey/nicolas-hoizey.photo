@@ -4,7 +4,11 @@ title: Photos on other platforms
 
 {%- css "critical" %}{% renderFile "src/assets/sass/components/photos.scss" %}{% endcss %}
 
-<h1>{{ title }}</h1>
+<div class="header">
+  {% include 'components/breadcrumb-tools.njk' %}
+  <h1>{{ title }}</h1>
+</div>
+
 
 <style>
 table {
