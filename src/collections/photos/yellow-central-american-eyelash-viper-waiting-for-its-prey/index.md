@@ -18,17 +18,29 @@ gear:
       model: Fujinon XF 100-400mm f/4.5-5.6 R LM OIS WR
       short: 100-400mm
 tags:
+  - Amérique centrale
+  - Amérique du Nord
   - animal
   - animal sauvage
   - animalière
   - animaux sauvages
   - Bothriechis
   - Bothriechis nigroadspersus
+  - Cahuita
+  - Cahuita National Park
+  - Central America
   - Central American eyelash-pitviper
+  - Costa Rica
   - crotales
   - Crotalinae
   - jaune
+  - Limón
+  - Limón Province
+  - North America
+  - parc national Cahuita
+  - Parque Nacional Cahuita
   - pit viper
+  - Provincia de Limón
   - reptiles
   - Reptilia
   - sauvage
