@@ -98,6 +98,7 @@ geo:
   longitude: -82.83109222166667
   country: Costa Rica
   city: Talamanca
+  map: true
 colors:
   vibrant: 192 210 12
   darkVibrant: 97 133 9
@@ -106,9 +107,6 @@ colors:
   darkMuted: 59 54 36
   lightMuted: 172 188 148
 lqip: data:image/webp;base64,UklGRpgCAABXRUJQVlA4IIwCAAAQFwCdASpkAEMAP1Wav1ixrKclNRsd+jAqiWgAx6DrL/5hTHKv+Jen0JnHMmvrEofG+ePIkmhWZjlS0U0/0YG98idGJYf07HskrbzeRhpqxBxCGolRMpYsagzz6xwYghhJv1U4ANR2prWXbupLwdCzZA+U3N8ZtW31UDFieoLKvge2FqnuGufNAKHJ/JvGuY8HURu8LjdjK/sT6afxTemlm7ipTYf3V7Kxpq7FXfjXu1NpkLPjnLtXzdSDmDXfpLoAAP6oZWQjoDYItoEmPEqmjz9xAXmTcwRfmek0kGoAoin4ZSQs1PHkY56VcRR5Pz4vYaaoDudDgUcDnRp+IX4y+6dDC0iFqe20x5I234Q8W2urrhTcmTrlgdfNwWul6ZuDbcsmfptZsVX7CvX0wuiyjUqlTsRhNu4hVYMnIZvTAjGP72KAO0zRPqeAOvFRqUhI9HTNp425NKxQ9o7/+CiF5vOeEYgzpraT4nMAxQLlYDEjlTmxYFyZ68LhDpcrMjFUG+pGY1MHl0/Utc0okmKjRe/wid6ZltPrEbhs/BSsgHt1TIIHF35SObHQXHz67TiCrUmUIS25VU9kFqrWkfP0SZLLJFDq16PPNk+yI6E2vCEmkhcjkOLbrkeONocpr2t6LI/PoMrmnwCvj4ZPa5zRhhPrmr1qdUGK09S6KV8E6jLX1hR40GSF1ZJFkgTj7zC9vfe4Wt8Vc7i6Wj3LlBgdNIVBHekbP8nhwnXHyke7qh1Kxp9Cn5MgvVQJJlOT3ADwDoXA5jV2M5taK50hUfccCfmLBjGLRrT2gWMu5lGfdhMvtNvspgsOIdEUfA0iPVFwyluoDNAg5fcIEvrFf9sAKTEcpuMl7zUMgAAA
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 This species is only found in Costa Rica, where it is commonly seen crawling around the banana plantations on the Caribbean side.
