@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-14T21:16:15.926Z",
+  "lastFetched": "2026-12-15T06:19:57.096Z",
   "webmentions": [
     {
       "type": "entry",
@@ -330745,6 +330745,106 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/proboscis-bats-at-rest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Lee from Colorado",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3eebb0e21fe7e181293ad94fde6749ddef0d68b374db6be1118c24b3c10221aa.jpg",
+        "url": "https://mstdn.social/@colo_lee"
+      },
+      "url": "https://mamot.fr/@nhoizey/117787228095987132#favorited-by-113069490426254653",
+      "published": "2026-12-14T23:36:20Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T23:36:20Z",
+      "wm-id": 2065106,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117787228095987132/113069490426254653",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Gabriele",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/69b697652a88d36b0c7ba120ae681630399999ebe25a0ee0a80472bbd596864f.jpg",
+        "url": "https://mastodon.uno/@gabmarter"
+      },
+      "url": "https://mamot.fr/@nhoizey/117787228095987132#favorited-by-117698790279480437",
+      "published": "2026-12-14T23:36:20Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T23:36:20Z",
+      "wm-id": 2065105,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117787228095987132/117698790279480437",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Bumblebee 🐝",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7aa966deb8ddf6064d65e6f72900dd0239d449892b8f358ae5ef1c2d4c33c305.jpg",
+        "url": "https://mamot.fr/@bumblebee"
+      },
+      "url": "https://mamot.fr/@nhoizey/117787228095987132#favorited-by-10585",
+      "published": "2026-12-14T23:59:48Z",
+      "published_ts": null,
+      "wm-received": "2026-12-14T23:59:48Z",
+      "wm-id": 2065113,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117787228095987132/10585",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "MigsGarden",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b2f2f851e0389fee326a2b99a2abc330864ad70a74d5886b9afd1a63214e7f00.jpg",
+        "url": "https://pixelfed.social/MigsGarden"
+      },
+      "url": "https://mamot.fr/@nhoizey/117787228095987132#favorited-by-112555206662590515",
+      "published": "2026-12-15T00:33:45Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T00:33:45Z",
+      "wm-id": 2065120,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117787228095987132/112555206662590515",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "oh my spood 🕸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/515badaeadc5ae2d586e065f72aa35c169b3e80e409194ccd004947d09c1cb5f.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117787228095987132#favorited-by-114891269374305316",
+      "published": "2026-12-15T00:59:55Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T00:59:55Z",
+      "wm-id": 2065122,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117787228095987132/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
       "wm-property": "like-of",
       "wm-private": false
     }
