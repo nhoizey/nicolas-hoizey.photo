@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-16T06:14:16.406Z",
+  "lastFetched": "2026-12-17T06:15:04.952Z",
   "webmentions": [
     {
       "type": "entry",
@@ -331085,6 +331085,86 @@
       "wm-received": "2026-12-15T23:17:57Z",
       "wm-id": 2065466,
       "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Thijs Lucas",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b9b1d24bc58cfce5eed887a49fa3fbfa993addc425e53a4eac73ea17e626f974.jpg",
+        "url": "https://pixel.tchncs.de/Thijs_Lucas"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-113856560557033345",
+      "published": "2026-12-16T06:26:58Z",
+      "published_ts": null,
+      "wm-received": "2026-12-16T06:26:58Z",
+      "wm-id": 2065535,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/113856560557033345",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Gitte Herden :autism: 📸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/0316c714b54aef2052a0be688513a37ffd56f06f780a28a8970dd72567918d9d.png",
+        "url": "https://tyrol.social/@Gittegrafie"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#reblogged-by-109264030815424135",
+      "published": "2026-12-16T11:34:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-16T11:34:32Z",
+      "wm-id": 2065603,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117791520748874297/109264030815424135",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Gitte Herden :autism: 📸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/0316c714b54aef2052a0be688513a37ffd56f06f780a28a8970dd72567918d9d.png",
+        "url": "https://tyrol.social/@Gittegrafie"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-109264030815424135",
+      "published": "2026-12-16T11:34:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-16T11:34:32Z",
+      "wm-id": 2065602,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/109264030815424135",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Jon Lord",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/9ddc0b9032fa39f93fdf620e5f2e009f871301b6a85847880c1fbd7c86d96cc0.jpg",
+        "url": "https://mastodon.world/@jonlord"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-111335975901436854",
+      "published": "2026-12-16T11:56:46Z",
+      "published_ts": null,
+      "wm-received": "2026-12-16T11:56:46Z",
+      "wm-id": 2065608,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/111335975901436854",
       "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
