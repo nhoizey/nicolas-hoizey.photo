@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-15T06:19:57.096Z",
+  "lastFetched": "2026-12-17T06:15:04.952Z",
   "webmentions": [
     {
       "type": "entry",
@@ -330845,6 +330845,329 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117787228095987132#favorited-by-114379521139960377",
+      "published": "2026-12-15T06:23:52Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T06:23:52Z",
+      "wm-id": 2065195,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117787228095987132/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117787228095987132#favorited-by-113513794052763932",
+      "published": "2026-12-15T07:46:25Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T07:46:25Z",
+      "wm-id": 2065218,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117787228095987132/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117787228095987132#favorited-by-114307257434206498",
+      "published": "2026-12-15T12:13:16Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T12:13:16Z",
+      "wm-id": 2065283,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117787228095987132/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Chisato Ohori",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/dcd14ad0440a45c441811b7f703c8a3226c20d17ce46ef7c277711c3fb5d561b.jpg",
+        "url": "https://mastodon.social/@chisatoohori"
+      },
+      "url": "https://mamot.fr/@nhoizey/117787228095987132#favorited-by-116789400242118447",
+      "published": "2026-12-15T17:22:36Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T17:22:36Z",
+      "wm-id": 2065365,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117787228095987132/116789400242118447",
+      "wm-target": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/juvenile-bare-throated-tiger-heron/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Sol R. ⛅",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/198355571dd89d9ae69a3e197699591f3eb0a41a02dc76220c3e189a7c30fd3a.jpg",
+        "url": "https://mamot.fr/@MarSolRivas"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-329706",
+      "published": "2026-12-15T17:56:26Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T17:56:26Z",
+      "wm-id": 2065382,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/329706",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "oh my spood 🕸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/515badaeadc5ae2d586e065f72aa35c169b3e80e409194ccd004947d09c1cb5f.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-114891269374305316",
+      "published": "2026-12-15T17:56:27Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T17:56:27Z",
+      "wm-id": 2065383,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Mark",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/572d2c9de65e36b99923bc6a3716e3cef703ca2a605c2c08b4a3cb4ad1615d64.png",
+        "url": "https://pixelfed.social/madnessbrains"
+      },
+      "url": "https://pixelfed.social/p/madnessbrains/1038516596137887784",
+      "published": "2026-12-15T18:14:11+00:00",
+      "published_ts": 1797358451,
+      "wm-received": "2026-12-15T18:26:26Z",
+      "wm-id": 2065386,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117791520748874297/117791683735287802",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "content": {
+        "text": "Fantastic capture of the speckled racer moving away."
+      },
+      "in-reply-to": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Mark",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/572d2c9de65e36b99923bc6a3716e3cef703ca2a605c2c08b4a3cb4ad1615d64.png",
+        "url": "https://pixelfed.social/madnessbrains"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-117615924871857053",
+      "published": "2026-12-15T18:26:46Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T18:26:46Z",
+      "wm-id": 2065387,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/117615924871857053",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Wilfried Strang",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b617d95a03f2834bba04f2e32a35b335bfa40c77f8f1832659ebad11bf35090a.jpg",
+        "url": "https://mastodon.social/@Strangphotography"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-114398726695840867",
+      "published": "2026-12-15T18:27:13Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T18:27:13Z",
+      "wm-id": 2065388,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/114398726695840867",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-114307257434206498",
+      "published": "2026-12-15T19:35:57Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T19:35:57Z",
+      "wm-id": 2065405,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-113513794052763932",
+      "published": "2026-12-15T19:36:02Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T19:36:02Z",
+      "wm-id": 2065406,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-114379521139960377",
+      "published": "2026-12-15T23:17:57Z",
+      "published_ts": null,
+      "wm-received": "2026-12-15T23:17:57Z",
+      "wm-id": 2065466,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Thijs Lucas",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b9b1d24bc58cfce5eed887a49fa3fbfa993addc425e53a4eac73ea17e626f974.jpg",
+        "url": "https://pixel.tchncs.de/Thijs_Lucas"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-113856560557033345",
+      "published": "2026-12-16T06:26:58Z",
+      "published_ts": null,
+      "wm-received": "2026-12-16T06:26:58Z",
+      "wm-id": 2065535,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/113856560557033345",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Gitte Herden :autism: 📸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/0316c714b54aef2052a0be688513a37ffd56f06f780a28a8970dd72567918d9d.png",
+        "url": "https://tyrol.social/@Gittegrafie"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#reblogged-by-109264030815424135",
+      "published": "2026-12-16T11:34:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-16T11:34:32Z",
+      "wm-id": 2065603,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117791520748874297/109264030815424135",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Gitte Herden :autism: 📸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/0316c714b54aef2052a0be688513a37ffd56f06f780a28a8970dd72567918d9d.png",
+        "url": "https://tyrol.social/@Gittegrafie"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-109264030815424135",
+      "published": "2026-12-16T11:34:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-16T11:34:32Z",
+      "wm-id": 2065602,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/109264030815424135",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Jon Lord",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/9ddc0b9032fa39f93fdf620e5f2e009f871301b6a85847880c1fbd7c86d96cc0.jpg",
+        "url": "https://mastodon.world/@jonlord"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-111335975901436854",
+      "published": "2026-12-16T11:56:46Z",
+      "published_ts": null,
+      "wm-received": "2026-12-16T11:56:46Z",
+      "wm-id": 2065608,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/111335975901436854",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
       "wm-property": "like-of",
       "wm-private": false
     }
