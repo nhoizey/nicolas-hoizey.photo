@@ -83,6 +83,7 @@ geo:
   longitude: -84.57460833333333
   country: Costa Rica
   city: San Carlos
+  map: true
 colors:
   vibrant: 223 126 17
   darkVibrant: 115 29 6
@@ -91,9 +92,6 @@ colors:
   darkMuted: 54 77 90
   lightMuted: 221 219 199
 lqip: data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAABwCgCdASpkAEMAP3Guzl80uKk1KFqp2xAuCWIA1QdRMp2rY+zLizmiUqebC7wTQTIAkPR2/JbAoNejEPYdi9fXMvsRqgnGqwVBvA5K4K5l0YZj43ddEQRMwvhTgAD+70xQGNQz1CNRuUL+YRI7sVi+1G42r06ilTaBRibZtWquyAhLTtihj87BrsTlESVAOhEYAOvGwpRNddKRV/vQkfL5NXYmLeWLWt/s1FtZwEXYIBppPr3pXC3wQDTo6R3qPvxQ1TjEGi4wHMX/iPR/VY8fV6U1lzjK8NPfoGZpJreiGCaxP+Wzs1INRIIsQAAA
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 Red-eyed leaf frog is a species of tree frog native to forests of Central America and northwestern South America.
