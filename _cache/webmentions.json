@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-17T06:15:04.952Z",
+  "lastFetched": "2026-12-18T06:14:23.793Z",
   "webmentions": [
     {
       "type": "entry",
@@ -331168,6 +331168,406 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Xaeseyes",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/25675b32ce9431b7ffa207ecdfcfaf8cfb549aa4e1e63da391f802070d8f5a5c.jpg",
+        "url": "https://mastodon.social/@xaeseyes81"
+      },
+      "url": "https://mamot.fr/@nhoizey/117800303990154271#favorited-by-116460724727129768",
+      "published": "2026-12-17T06:59:30Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T06:59:30Z",
+      "wm-id": 2065785,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117800303990154271/116460724727129768",
+      "wm-target": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117800303990154271#favorited-by-110651355078160221",
+      "published": "2026-12-17T07:36:18Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T07:36:18Z",
+      "wm-id": 2065789,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117800303990154271/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "GuettisKnippse",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/29d8bec261fbd6cf10cbf4c1e4b1930709d5f5a848228c4b809831fce57c8021.png",
+        "url": "https://federation.network/@GuettisKnippse"
+      },
+      "url": "https://mamot.fr/@nhoizey/117800303990154271#favorited-by-111626648801109062",
+      "published": "2026-12-17T07:36:19Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T07:36:19Z",
+      "wm-id": 2065790,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117800303990154271/111626648801109062",
+      "wm-target": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "oh my spood 🕸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/515badaeadc5ae2d586e065f72aa35c169b3e80e409194ccd004947d09c1cb5f.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117800303990154271#favorited-by-114891269374305316",
+      "published": "2026-12-17T07:36:20Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T07:36:20Z",
+      "wm-id": 2065791,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117800303990154271/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Bäume verschenken im Regenwald",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/d4b63e370e8950c9174efaebcae6c2b88452dc1c2f94cfb623b481dc084efa4a.jpg",
+        "url": "https://social.tchncs.de/@PlantacionesEdelman"
+      },
+      "url": "https://mamot.fr/@nhoizey/117800303990154271#favorited-by-359288",
+      "published": "2026-12-17T09:18:01Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T09:18:01Z",
+      "wm-id": 2065829,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117800303990154271/359288",
+      "wm-target": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Sam",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/ffae6af360014cc7ed737ab8552bf2fe537851414c62b05bd6bce2da9fc7bb34.jpg",
+        "url": "https://kind.social/@imherzen"
+      },
+      "url": "https://mamot.fr/@nhoizey/117800303990154271#favorited-by-113906621033686473",
+      "published": "2026-12-17T12:24:13Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T12:24:13Z",
+      "wm-id": 2065876,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117800303990154271/113906621033686473",
+      "wm-target": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117800303990154271#favorited-by-114307257434206498",
+      "published": "2026-12-17T13:31:08Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T13:31:08Z",
+      "wm-id": 2065895,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117800303990154271/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117800303990154271#favorited-by-114379521139960377",
+      "published": "2026-12-17T14:01:48Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T14:01:48Z",
+      "wm-id": 2065906,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117800303990154271/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117800303990154271#favorited-by-113513794052763932",
+      "published": "2026-12-17T16:35:51Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T16:35:51Z",
+      "wm-id": 2065941,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117800303990154271/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Carita Sommer 🇮🇱 🇺🇦💚",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/ddc1f3cb09595c92ed87e54bc34ada02b90ec68b624fab782618a0ad6d537d8c.jpg",
+        "url": "https://mastodon.social/@Carita_Sommer"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-110655101239377604",
+      "published": "2026-12-17T18:08:28Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T18:08:28Z",
+      "wm-id": 2065956,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/110655101239377604",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Bombina variegata 🐸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/bd516be8bf9f942008e2d2fa924a881172393a12858d6c21621c13c1bae0f4c9.jpg",
+        "url": "https://vivaristics.net/@Bombina_variegata"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-109853022026353002",
+      "published": "2026-12-17T18:08:28Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T18:08:28Z",
+      "wm-id": 2065955,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/109853022026353002",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Obsidian Ophidians",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/94023763ccd8e4ea2a8a3a170562ac6b7ff40910fc430cd5790b3495303d7574.jpg",
+        "url": "https://vivaristics.net/@ObsidianOphidians"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-109762070377135938",
+      "published": "2026-12-17T18:08:28Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T18:08:28Z",
+      "wm-id": 2065954,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/109762070377135938",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-113513794052763932",
+      "published": "2026-12-17T18:08:30Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T18:08:30Z",
+      "wm-id": 2065957,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "oh my spood 🕸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/515badaeadc5ae2d586e065f72aa35c169b3e80e409194ccd004947d09c1cb5f.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-114891269374305316",
+      "published": "2026-12-17T18:08:31Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T18:08:31Z",
+      "wm-id": 2065958,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Marcgravia",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/d77fdcbd71f60faf7b5678427bc68e19cd050f61cc2073609a62c260f5491976.jpg",
+        "url": "https://troet.cafe/@Marcgravia"
+      },
+      "url": "https://mamot.fr/@nhoizey/117791520748874297#favorited-by-116069852075024935",
+      "published": "2026-12-17T18:08:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T18:08:32Z",
+      "wm-id": 2065959,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117791520748874297/116069852075024935",
+      "wm-target": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/speckled-racer-slithering-away/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-114307257434206498",
+      "published": "2026-12-17T19:08:52Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T19:08:52Z",
+      "wm-id": 2065967,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "MigsGarden",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b2f2f851e0389fee326a2b99a2abc330864ad70a74d5886b9afd1a63214e7f00.jpg",
+        "url": "https://pixelfed.social/MigsGarden"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-112555206662590515",
+      "published": "2026-12-17T19:41:15Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T19:41:15Z",
+      "wm-id": 2065977,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/112555206662590515",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Myotis Myotis 🎄",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/708da73d081b6eaea3901803eddc3081d25a3eb4b86ddb8c9268bd17c18a2650.jpg",
+        "url": "https://pixelfed.social/Myotis"
+      },
+      "url": "https://mamot.fr/@nhoizey/117800303990154271#favorited-by-503687",
+      "published": "2026-12-17T21:42:38Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T21:42:38Z",
+      "wm-id": 2065990,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117800303990154271/503687",
+      "wm-target": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/central-american-two-toed-sloth/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-114379521139960377",
+      "published": "2026-12-17T23:18:07Z",
+      "published_ts": null,
+      "wm-received": "2026-12-17T23:18:07Z",
+      "wm-id": 2066003,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-110651355078160221",
+      "published": "2026-12-18T04:39:33Z",
+      "published_ts": null,
+      "wm-received": "2026-12-18T04:39:33Z",
+      "wm-id": 2066037,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
       "wm-property": "like-of",
       "wm-private": false
     }
