@@ -98,6 +98,8 @@ lqip: data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAAAwCACdASpkAEMAP3GyzF60ub2
 
 There was unfortunately a lot of steam on my camera lens when we saw this small yet impressive animal.
 
+Although once listed as a synonym of Schlegel's eyelash-pitviper, it was revalidated in a 2024 revision of the latter species: https://www.nationalgeographic.com/animals/article/eyelash-viper-species-discovery
+
 This arboreal species occurs in evergreen lowland/foothill forests, plantations, and rural gardens. They can be found in low shrubby vegetation but also in 32-35 metre high tree canopies.
 
 During the day, most individuals remain in hunting posture on or close to their night perches, although some may hide inside bromeliads, or remain active, moving at ground level or on vegetation.

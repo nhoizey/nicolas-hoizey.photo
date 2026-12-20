@@ -44,7 +44,13 @@ import puppeteer from "puppeteer-core";
 		const fileExists = await access(file)
 			.then(() => true)
 			.catch(() => false);
-		if (fileExists) return;
+
+		const noMapFile = path.join(folder, "no-map");
+		const noMapFileExists = await access(noMapFile)
+			.then(() => true)
+			.catch(() => false);
+
+		if (fileExists || noMapFileExists) return;
 
 		const photoUrl = `http://localhost:8080/${resourcePath}/`;
 
