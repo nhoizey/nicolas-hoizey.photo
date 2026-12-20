@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-19T06:12:52.649Z",
+  "lastFetched": "2026-12-20T06:13:50.992Z",
   "webmentions": [
     {
       "type": "entry",
@@ -331768,6 +331768,246 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/reticulate-lubber-grasshopper-in-cahuita-national-park/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/reticulate-lubber-grasshopper-in-cahuita-national-park/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813006521241242#favorited-by-113513794052763932",
+      "published": "2026-12-19T13:05:07Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:05:07Z",
+      "wm-id": 2066804,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813006521241242/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813006521241242#favorited-by-114379521139960377",
+      "published": "2026-12-19T13:05:07Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:05:07Z",
+      "wm-id": 2066803,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813006521241242/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Nick",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/1d233ff4d23cd7ed68d5b851c4ef58143a267bdb8a9dc03e9dd7e1e85362d9cd.png",
+        "url": "https://mastodon.social/@disturbedUkr"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813006521241242#favorited-by-116658423665691819",
+      "published": "2026-12-19T13:05:07Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:05:07Z",
+      "wm-id": 2066802,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813006521241242/116658423665691819",
+      "wm-target": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Archlinette",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b5a01cf15fe7dbb7a0ead5cbd1aaca71128635d47e9de4afecf99ca98823c178.png",
+        "url": "https://mastodon.art/@Archlinette"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813006521241242#favorited-by-117749976391957061",
+      "published": "2026-12-19T13:05:08Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:05:08Z",
+      "wm-id": 2066805,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813006521241242/117749976391957061",
+      "wm-target": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813006521241242#favorited-by-114307257434206498",
+      "published": "2026-12-19T13:41:10Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:41:10Z",
+      "wm-id": 2066824,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813006521241242/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tom Goetz",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/61fd94889d891e3b6888861dee69374a7fdf071632e3d776486a8eb89f53460e.png",
+        "url": "https://pixelfed.social/tcgoetz"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813006521241242#favorited-by-111546248992991591",
+      "published": "2026-12-19T13:41:11Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:41:11Z",
+      "wm-id": 2066825,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813006521241242/111546248992991591",
+      "wm-target": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Sam",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/ffae6af360014cc7ed737ab8552bf2fe537851414c62b05bd6bce2da9fc7bb34.jpg",
+        "url": "https://kind.social/@imherzen"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813006521241242#favorited-by-113906621033686473",
+      "published": "2026-12-19T13:41:12Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:41:12Z",
+      "wm-id": 2066826,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813006521241242/113906621033686473",
+      "wm-target": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Bäume verschenken im Regenwald",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/d4b63e370e8950c9174efaebcae6c2b88452dc1c2f94cfb623b481dc084efa4a.jpg",
+        "url": "https://social.tchncs.de/@PlantacionesEdelman"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813006521241242#reblogged-by-359288",
+      "published": "2026-12-19T13:41:13Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:41:13Z",
+      "wm-id": 2066827,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813006521241242/359288",
+      "wm-target": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Wilfried Strang",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b617d95a03f2834bba04f2e32a35b335bfa40c77f8f1832659ebad11bf35090a.jpg",
+        "url": "https://mastodon.social/@Strangphotography"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813006521241242#favorited-by-114398726695840867",
+      "published": "2026-12-19T14:15:34Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T14:15:34Z",
+      "wm-id": 2066839,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813006521241242/114398726695840867",
+      "wm-target": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813006521241242#favorited-by-110651355078160221",
+      "published": "2026-12-19T14:46:09Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T14:46:09Z",
+      "wm-id": 2066857,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813006521241242/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/collared-aracari-in-the-forest/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Escapist :fsfe: 🇪🇺",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/5db26152e6a9d3b94124ba9fb2fbfc19a7c6d9dfc62355b5a8f9d5145c0a0839.gif",
+        "url": "https://mastodon.social/@The_Escapist"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-111460798089465577",
+      "published": "2026-12-19T23:23:40Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T23:23:40Z",
+      "wm-id": 2067024,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/111460798089465577",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Mycelium",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/5ab618504f7ba845f3626c9d3b758cfc29744da252e0798b9c820b44646a3abf.jpg",
+        "url": "https://vivaristics.net/@mycelium"
+      },
+      "url": "https://mamot.fr/@nhoizey/117802726322176558#favorited-by-109627765369337057",
+      "published": "2026-12-19T23:54:18Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T23:54:18Z",
+      "wm-id": 2067036,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117802726322176558/109627765369337057",
+      "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
       "wm-property": "like-of",
       "wm-private": false
     }
