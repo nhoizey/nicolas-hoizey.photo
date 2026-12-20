@@ -65,6 +65,7 @@ geo:
   direction: 260.4448548812665
   country: Costa Rica
   city: Talamanca
+  map: true
 colors:
   vibrant: 196 196 108
   darkVibrant: 94.62233009708737 94.62233009708739 37.977669902912616
@@ -73,9 +74,6 @@ colors:
   darkMuted: 53 59 31
   lightMuted: 180 191 199
 lqip: data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAACwCgCdASpkAEMAP3Gmx1m0rLGlMHVa0pAuCWcA1UNT2Hu+5fV6zlHsVQF7Xt3KQ+WNRYHkKLMMUmKNcrw8/yzjLmIBIxNEKrvcjhrDg/Uet1y84jkc8ve/OpRwniAAAP6dh+VV/agWIz/i6nKwkWEEx6QHV8nfGfUhwVBZMRwZElN98rYqHa9H76ZxHGrYONqIHjilu1irv4XUTOJ84XG12GI/ouvDGDT6P96UsEH/LC0tPUDbuA5ybLTOs99VHCJNKdGc/T+DgZ0Peog7qdq7wZvltWl4WpJAQPmMkmiaNIYAAAA=
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 Most Caribbean beaches are white sand and postcard-perfect. Playa Negra is neither of those things — it's 2 km of dark volcanic sand with a wall of coconut palms at the edge.

@@ -79,6 +79,7 @@ geo:
   longitude: -84.57437222166666
   country: Costa Rica
   city: San Carlos
+  map: true
 colors:
   vibrant: 231 205 48
   darkVibrant: 121 108 8
@@ -87,9 +88,6 @@ colors:
   darkMuted: 120 104 68
   lightMuted: 144.68478260869563 121.40217391304353 8.315217391304357
 lqip: data:image/webp;base64,UklGRg4BAABXRUJQVlA4IAIBAADwCACdASpkAEMAP3GkzFw0tjOsLNbbCsAuCUAaN4m+gkDKCkvhTGM5ThAoLsqkAiMeqGXhw98CSR5iRXp+o140vd1KWtdaZS5hSMSdEYXeAAD+71ec3TaLxnpxT9ljF4/a2UNRKyF2v46PfAdBqz03XpT/0YI8X5dgtNajfrIgiF7ddpkU5ReN2K4rB34ADV1gGrGpnrypEzP6UDQmM8wNE9tM5nxKgBvHH1s4JtpahW3D3fMkDjsK6UiK6Rzg77tyGyEB/3MR+kYDr+WB5jWinc2UVHlBJM7CK2O+ZhtFOJCA4ClT0LTfB8Zv7lsb3ZKxXmDHRJu2j43Ig6p913EAAAA=
-missing_data:
-  map: true
-  opengraph: true
 ---
 
 Although once listed as a synonym of Schlegel's eyelash-pitviper, it was revalidated in a 2024 revision of the latter species: https://www.nationalgeographic.com/animals/article/eyelash-viper-species-discovery
