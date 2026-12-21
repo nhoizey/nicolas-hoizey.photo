@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-20T06:13:50.992Z",
+  "lastFetched": "2026-12-21T06:21:08.786Z",
   "webmentions": [
     {
       "type": "entry",
@@ -332008,6 +332008,186 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/yellow-central-american-eyelash-viper-waiting-for-its-prey/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Sfigata",
+        "photo": "https://avatars.webmention.io/mamot.fr/db1d635fb4356e493a52ae26f48c9f875d733a757cb82141ea43b0221d79f2d5.png",
+        "url": "https://mamot.fr/@Sfigata"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-177781",
+      "published": "2026-12-20T19:02:11Z",
+      "published_ts": null,
+      "wm-received": "2026-12-20T19:02:11Z",
+      "wm-id": 2067288,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/177781",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "oh my spood 🕸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/5305bc3bd27e3e1e5b14b27cb73f220c2d48603c00a1574a1d5218042677a1bc.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-114891269374305316",
+      "published": "2026-12-20T19:02:11Z",
+      "published_ts": null,
+      "wm-received": "2026-12-20T19:02:11Z",
+      "wm-id": 2067287,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "0gust1",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b66213780db91e0aa26d2ac18710e30361466a19a9e917e0f24ee67fbe6ad041.png",
+        "url": "https://merveilles.town/@0gust1"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-163764",
+      "published": "2026-12-20T19:02:15Z",
+      "published_ts": null,
+      "wm-received": "2026-12-20T19:02:15Z",
+      "wm-id": 2067289,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/163764",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Bäume verschenken im Regenwald",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/d4b63e370e8950c9174efaebcae6c2b88452dc1c2f94cfb623b481dc084efa4a.jpg",
+        "url": "https://social.tchncs.de/@PlantacionesEdelman"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-359288",
+      "published": "2026-12-20T19:36:33Z",
+      "published_ts": null,
+      "wm-received": "2026-12-20T19:36:33Z",
+      "wm-id": 2067295,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/359288",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Will Browar 👨🏻‍💻",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7719d95b97f1d033c73b29249015bc3eb43252475bf5a9b9db59061fd7c0f50d.jpg",
+        "url": "https://hachyderm.io/@wbrowar"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-109778596975374496",
+      "published": "2026-12-20T19:36:33Z",
+      "published_ts": null,
+      "wm-received": "2026-12-20T19:36:33Z",
+      "wm-id": 2067294,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/109778596975374496",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "MigsGarden",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b2f2f851e0389fee326a2b99a2abc330864ad70a74d5886b9afd1a63214e7f00.jpg",
+        "url": "https://pixelfed.social/MigsGarden"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-112555206662590515",
+      "published": "2026-12-20T19:37:34Z",
+      "published_ts": null,
+      "wm-received": "2026-12-20T19:37:34Z",
+      "wm-id": 2067296,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/112555206662590515",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "eric moerschel",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/e34ca18f9a647815a8c420e6faeb82fc31bcadd97d44e02a525e1a401f790661.jpg",
+        "url": "https://pixelfed.social/breadless-arts"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-113839934020705967",
+      "published": "2026-12-20T19:59:14Z",
+      "published_ts": null,
+      "wm-received": "2026-12-20T19:59:14Z",
+      "wm-id": 2067299,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/113839934020705967",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-113513794052763932",
+      "published": "2026-12-20T21:17:54Z",
+      "published_ts": null,
+      "wm-received": "2026-12-20T21:17:54Z",
+      "wm-id": 2067314,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Puipuit ! 🖋️📓🪩",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/418ae0ffb6273792e255f3af97d3bf64c7bb8f4d5c8d32448cfd5892d05d6a50.jpg",
+        "url": "https://piaille.fr/@LaDameDuLac"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-116330356836946152",
+      "published": "2026-12-20T23:05:07Z",
+      "published_ts": null,
+      "wm-received": "2026-12-20T23:05:07Z",
+      "wm-id": 2067330,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/116330356836946152",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
       "wm-property": "like-of",
       "wm-private": false
     }
