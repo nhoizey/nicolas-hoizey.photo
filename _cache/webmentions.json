@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-21T06:21:08.786Z",
+  "lastFetched": "2026-12-22T06:15:22.519Z",
   "webmentions": [
     {
       "type": "entry",
@@ -332188,6 +332188,266 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Sam",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/ffae6af360014cc7ed737ab8552bf2fe537851414c62b05bd6bce2da9fc7bb34.jpg",
+        "url": "https://kind.social/@imherzen"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-113906621033686473",
+      "published": "2026-12-21T12:43:12Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T12:43:12Z",
+      "wm-id": 2067512,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/113906621033686473",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117820055116207550#favorited-by-114307257434206498",
+      "published": "2026-12-21T14:45:38Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T14:45:38Z",
+      "wm-id": 2067553,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117820055116207550/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/playa-negra-in-puerto-viejo-de-talamanca/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "emmagene :heart_transgender:",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7bd82c34c40b9c8903f862650eba9b70f8ce0615990bdaaf6781a9249abef3e1.png",
+        "url": "https://social.lol/@emma"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-117568558435272367",
+      "published": "2026-12-21T15:45:55Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T15:45:55Z",
+      "wm-id": 2067565,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/117568558435272367",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Sol R. ⛅",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/198355571dd89d9ae69a3e197699591f3eb0a41a02dc76220c3e189a7c30fd3a.jpg",
+        "url": "https://mamot.fr/@MarSolRivas"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-329706",
+      "published": "2026-12-21T16:14:33Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T16:14:33Z",
+      "wm-id": 2067570,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/329706",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Loy Hena",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/c85e7ed7d34c4fe080ec042cd55e5339589d239b084e491fcc7334f35210a6f3.jpg",
+        "url": "https://eldritch.cafe/@loyhena"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-110608611177397198",
+      "published": "2026-12-21T16:14:33Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T16:14:33Z",
+      "wm-id": 2067569,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/110608611177397198",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "WP",
+        "photo": "https://avatars.webmention.io/mamot.fr/db1d635fb4356e493a52ae26f48c9f875d733a757cb82141ea43b0221d79f2d5.png",
+        "url": "https://mastodon.social/@WhittPhotography"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-117649655836526333",
+      "published": "2026-12-21T16:14:33Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T16:14:33Z",
+      "wm-id": 2067568,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/117649655836526333",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-113513794052763932",
+      "published": "2026-12-21T16:14:34Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T16:14:34Z",
+      "wm-id": 2067571,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-110651355078160221",
+      "published": "2026-12-21T16:14:35Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T16:14:35Z",
+      "wm-id": 2067572,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Francien Bergmans",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/fc75b341474cdca4d90e6773e705f7ea9d2313895ed8a043add8eb296b4b6186.jpg",
+        "url": "https://mastodon.social/@Francien63"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-116113577084662076",
+      "published": "2026-12-21T16:39:23Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T16:39:23Z",
+      "wm-id": 2067582,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/116113577084662076",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-114379521139960377",
+      "published": "2026-12-21T17:12:11Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T17:12:11Z",
+      "wm-id": 2067596,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "oh my spood 🕸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/5305bc3bd27e3e1e5b14b27cb73f220c2d48603c00a1574a1d5218042677a1bc.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-114891269374305316",
+      "published": "2026-12-21T17:38:58Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T17:38:58Z",
+      "wm-id": 2067597,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "decibyte",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/dd22256eae120fe2eb558073acfe8e8ea232052a3b745efa1b9f7a25d8005166.png",
+        "url": "https://social.data.coop/@decibyte"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-108271170489164264",
+      "published": "2026-12-21T19:14:12Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T19:14:12Z",
+      "wm-id": 2067611,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/108271170489164264",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "gabisim",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/e6ea7afea0be70ffb9d4c3788e4519ed327e78daa6fe5672050e60459e0c84b0.png",
+        "url": "https://pixelfed.social/gabisim"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-116013168770614572",
+      "published": "2026-12-21T23:47:55Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T23:47:55Z",
+      "wm-id": 2067670,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/116013168770614572",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
       "wm-property": "like-of",
       "wm-private": false
     }
