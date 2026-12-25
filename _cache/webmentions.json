@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-23T06:15:20.563Z",
+  "lastFetched": "2026-12-25T06:16:02.539Z",
   "webmentions": [
     {
       "type": "entry",
@@ -332465,6 +332465,26 @@
       "wm-received": "2026-12-22T11:26:07Z",
       "wm-id": 2067794,
       "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/163764",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "L'Échoppe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/87ae887c696dd453ee36fd34c04e5e61ea8d0281be3d211e058c6384c2e292f7.png",
+        "url": "https://mastodon.social/@echoppe33"
+      },
+      "url": "https://mamot.fr/@nhoizey/117824990184602838#favorited-by-117174078745581150",
+      "published": "2026-12-24T18:37:35Z",
+      "published_ts": null,
+      "wm-received": "2026-12-24T18:37:35Z",
+      "wm-id": 2068621,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117824990184602838/117174078745581150",
       "wm-target": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/green-and-black-poison-dart-frog/",
