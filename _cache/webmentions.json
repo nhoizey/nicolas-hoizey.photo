@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-29T06:16:04.495Z",
+  "lastFetched": "2026-12-30T06:15:06.505Z",
   "webmentions": [
     {
       "type": "entry",
@@ -334752,6 +334752,186 @@
       "wm-target": "https://nicolas-hoizey.photo/photos/red-eyed-leaf-frog-couple-in-the-night/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/red-eyed-leaf-frog-couple-in-the-night/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "dick van de bunt",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/3f83b18a8ec6f9675abb34f4e4ee4fe8e6267b70db023d9a1f02b594b5f59046.jpg",
+        "url": "https://pixelfed.social/d_ck"
+      },
+      "url": "https://mamot.fr/@nhoizey/117869934640965174#favorited-by-114307257434206498",
+      "published": "2026-12-29T14:12:56Z",
+      "published_ts": null,
+      "wm-received": "2026-12-29T14:12:56Z",
+      "wm-id": 2070300,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/114307257434206498",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "heiter.keit",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/04adf1b8869032c574e32fcffdba18a959b080666c6cd2eef50a4bc10cf6c272.png",
+        "url": "https://mastodon.social/@heiter"
+      },
+      "url": "https://mamot.fr/@nhoizey/117869934640965174#favorited-by-117625045649703572",
+      "published": "2026-12-29T14:48:41Z",
+      "published_ts": null,
+      "wm-received": "2026-12-29T14:48:41Z",
+      "wm-id": 2070304,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/117625045649703572",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Oliver Švob",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/bbf2c20a6ab6b7c81d0f5071eef36a05d7a06aca612130e11a0831a432fa9a46.jpg",
+        "url": "https://pixelfed.social/malioli"
+      },
+      "url": "https://mamot.fr/@nhoizey/117869934640965174#favorited-by-117516461113454605",
+      "published": "2026-12-29T15:15:47Z",
+      "published_ts": null,
+      "wm-received": "2026-12-29T15:15:47Z",
+      "wm-id": 2070311,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/117516461113454605",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Jay Tee Photography",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a24a64d79e6163517ff78c06150bfe69948c7d10a5c7eb4a47b711d80bae43ed.jpg",
+        "url": "https://pixelfed.social/jay-tee"
+      },
+      "url": "https://mamot.fr/@nhoizey/117869934640965174#favorited-by-116742250948961588",
+      "published": "2026-12-29T15:15:48Z",
+      "published_ts": null,
+      "wm-received": "2026-12-29T15:15:48Z",
+      "wm-id": 2070312,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/116742250948961588",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117869934640965174#favorited-by-110651355078160221",
+      "published": "2026-12-29T15:44:56Z",
+      "published_ts": null,
+      "wm-received": "2026-12-29T15:44:56Z",
+      "wm-id": 2070315,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "oh my spood 🕸",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/5305bc3bd27e3e1e5b14b27cb73f220c2d48603c00a1574a1d5218042677a1bc.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117869934640965174#favorited-by-114891269374305316",
+      "published": "2026-12-29T15:44:57Z",
+      "published_ts": null,
+      "wm-received": "2026-12-29T15:44:57Z",
+      "wm-id": 2070316,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "arcturus@pixelfed.social",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2f027161f557520e166dbd694661ec04e8b36183b988d6c8df505aa9d948d88d.jpg",
+        "url": "https://pixelfed.social/arcturus"
+      },
+      "url": "https://mamot.fr/@nhoizey/117869934640965174#favorited-by-113513794052763932",
+      "published": "2026-12-29T17:40:28Z",
+      "published_ts": null,
+      "wm-received": "2026-12-29T17:40:28Z",
+      "wm-id": 2070353,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/113513794052763932",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vincent de Waleffe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/6cd74eecbab6bc8dc799749939f677afc1f6788f3082c2a22eaf5edf66825efa.jpg",
+        "url": "https://pixelfed.fr/Vindwa"
+      },
+      "url": "https://mamot.fr/@nhoizey/117869934640965174#favorited-by-114379521139960377",
+      "published": "2026-12-29T18:12:59Z",
+      "published_ts": null,
+      "wm-received": "2026-12-29T18:12:59Z",
+      "wm-id": 2070356,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/114379521139960377",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Jacob",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/f6a359b7aad176d4fd9fe228c1bfa9b7369a11a97593450f2c11356502ff2a3a.png",
+        "url": "https://pixelfed.social/CupYou"
+      },
+      "url": "https://mamot.fr/@nhoizey/117869934640965174#favorited-by-114117570952348818",
+      "published": "2026-12-29T18:45:10Z",
+      "published_ts": null,
+      "wm-received": "2026-12-29T18:45:10Z",
+      "wm-id": 2070367,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/114117570952348818",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
       "wm-property": "like-of",
       "wm-private": false
     }
