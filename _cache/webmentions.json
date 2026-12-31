@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-30T06:15:06.505Z",
+  "lastFetched": "2026-12-31T06:15:24.748Z",
   "webmentions": [
     {
       "type": "entry",
@@ -334929,6 +334929,26 @@
       "wm-received": "2026-12-29T18:45:10Z",
       "wm-id": 2070367,
       "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/114117570952348818",
+      "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Myotis Myotis 🎄",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/708da73d081b6eaea3901803eddc3081d25a3eb4b86ddb8c9268bd17c18a2650.jpg",
+        "url": "https://pixelfed.social/Myotis"
+      },
+      "url": "https://mamot.fr/@nhoizey/117869934640965174#favorited-by-503687",
+      "published": "2026-12-30T22:49:05Z",
+      "published_ts": null,
+      "wm-received": "2026-12-30T22:49:05Z",
+      "wm-id": 2070827,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117869934640965174/503687",
       "wm-target": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.photo/photos/green-central-american-eyelash-pitviper-at-night/",
